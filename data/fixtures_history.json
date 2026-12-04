@@ -18987,6 +18987,54 @@
           "team_id": 66
         }
       ]
+    },
+    {
+      "fixture_id": "XHMeEIbdqGEUr5SWRIUpN",
+      "kickoff_utc": "2026-12-03T16:30:00.000Z",
+      "venue": null,
+      "league_name": "FAカップ",
+      "country_code": "",
+      "country_ja": "ポーランド",
+      "round": null,
+      "status": "RESULT",
+      "home_team_id": "2rmvyrkwubmzhn40z6bjgduaj",
+      "home_team": "テルマリカニエチェツァ",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/91z3x8v4rQ4I3tggsUFlK.png",
+      "home_score": 0,
+      "away_team_id": "8jw3s68b9lil5xcgjvbcmrgc2",
+      "away_team": "ヤギエロニア・ビャウィストク",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/sUgnbwMe4NBm6MYSThEbA.png",
+      "away_score": 3,
+      "jp_players": [
+        {
+          "name": "小林友希",
+          "team_id": 336
+        }
+      ]
+    },
+    {
+      "fixture_id": "qECGvy0UaEOfj5eL5quUW",
+      "kickoff_utc": "2026-12-03T20:00:00.000Z",
+      "venue": null,
+      "league_name": "コパ・デル・レイ",
+      "country_code": "esp",
+      "country_ja": "スペイン",
+      "round": null,
+      "status": "RESULT",
+      "home_team_id": "tHHe7xsy8cSh2rGqR2wKx",
+      "home_team": "レアル・ハエン",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/sJXrNupIs5ECWKhKvGB16.png",
+      "home_score": 0,
+      "away_team_id": "ba5e91hjacvma2sjvixn00pjo",
+      "away_team": "バレンシア",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/GBjhrfqF1SgdL1HLfI-7z.png",
+      "away_score": 2,
+      "jp_players": [
+        {
+          "name": "佐藤龍之介",
+          "team_id": 532
+        }
+      ]
     }
   ]
 }
