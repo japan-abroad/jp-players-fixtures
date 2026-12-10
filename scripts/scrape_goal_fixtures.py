@@ -246,6 +246,8 @@ def _parse_day(html: str) -> list[dict]:
             block = json.loads(m.group(1))
         except json.JSONDecodeError:
             continue
+        if not isinstance(block, dict) or not isinstance(block.get("url"), str):
+            continue
         slug = urllib.parse.unquote(block["url"].rstrip("/").split("/")[-1])
         ld_by_id[slug] = block
 
