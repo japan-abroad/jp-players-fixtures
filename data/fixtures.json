@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T05:40:33.108372+00:00",
+  "fetched_at": "2026-12-16T16:48:59.801489+00:00",
   "clubs": [
     {
       "team_id": 167,
@@ -8720,15 +8720,15 @@
       "country_code": "jpn",
       "country_ja": "日本",
       "round": null,
-      "status": "FIXTURE",
+      "status": "RESULT",
       "home_team_id": "92br3632xgmc25jvr0jesfvl6",
       "home_team": "ガンバ大阪",
       "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/pmOx2KyUQyiYesvjsQsg1.png",
-      "home_score": null,
+      "home_score": 1,
       "away_team_id": "3lyo0vqgndy4fuzlfo5l9ql30",
       "away_team": "柏レイソル",
       "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/k4W_R3N6Jow9zxNWpydx7.png",
-      "away_score": null,
+      "away_score": 0,
       "jp_players": []
     },
     {
@@ -8739,15 +8739,15 @@
       "country_code": "jpn",
       "country_ja": "日本",
       "round": null,
-      "status": "FIXTURE",
+      "status": "RESULT",
       "home_team_id": "9s2g5k3dlmfii452t8edaeozh",
       "home_team": "鹿島アントラーズ",
       "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/AKmeZOrFx8TdExAsHBl28.png",
-      "home_score": null,
+      "home_score": 1,
       "away_team_id": "c893rjzz7makmez86fze25a2e",
       "away_team": "FC町田ゼルビア",
       "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/NhE-U78YA5p-r_6zUfhbK.png",
-      "away_score": null,
+      "away_score": 0,
       "jp_players": []
     },
     {
