@@ -22115,6 +22115,30 @@
           "team_id": 532
         }
       ]
+    },
+    {
+      "fixture_id": "SlkKWxsHGuhB2rKHoFnER",
+      "kickoff_utc": "2026-12-17T20:00:00.000Z",
+      "venue": "Stade Louis II, Monaco",
+      "league_name": "UEFAカンファレンスリーグ",
+      "country_code": "",
+      "country_ja": "International",
+      "round": null,
+      "status": "RESULT",
+      "home_team_id": "4t4hod56fsj7utpjdor8so5q6",
+      "home_team": "モナコ",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/F_zla_b5a_HE5hGvveHfz.png",
+      "home_score": 6,
+      "away_team_id": "2h2amyQ7r3DENiEjBHGdp",
+      "away_team": "リンカーン・レッド・インプス",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/7LWBpKyt4MbsOAl1nNuvM.png",
+      "away_score": 0,
+      "jp_players": [
+        {
+          "name": "南野拓実",
+          "team_id": 91
+        }
+      ]
     }
   ]
 }
