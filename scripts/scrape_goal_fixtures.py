@@ -578,6 +578,12 @@ def main() -> None:
                 if club:
                     matches_by_team[club["team_id"]].append(match)
 
+    if not all_matches:
+        # goal.com側の構造変更等で全件取れなかった場合。既存fixtures.jsonを
+        # 空で上書きせず、ワークフローを失敗させて通知(GitHubの失敗メール)に乗せる。
+        print("エラー: 試合を1件も取得できませんでした(goal.comの構造変更の可能性)。", file=sys.stderr)
+        sys.exit(1)
+
     all_matches.sort(key=lambda m: m["kickoff_utc"])
 
     fixtures_by_club = []
