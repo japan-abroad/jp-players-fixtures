@@ -203,7 +203,7 @@ MATCH_RE = re.compile(
     re.S,
 )
 LD_JSON_RE = re.compile(
-    r'<script type="application/ld\+json" data-next-head="">(\{[^<]*?"SportsEvent"[^<]*?\})</script>'
+    r'<script type="application/ld\+json"[^>]*>(\{[^<]*?"SportsEvent"[^<]*?\})</script>'
 )
 
 _last_request_at = 0.0
@@ -246,10 +246,19 @@ def _parse_day(html: str) -> list[dict]:
             block = json.loads(m.group(1))
         except json.JSONDecodeError:
             continue
-        if not isinstance(block, dict) or not isinstance(block.get("url"), str):
-            continue
-        slug = urllib.parse.unquote(block["url"].rstrip("/").split("/")[-1])
-        ld_by_id[slug] = block
+        # 2026-12: goal.com側がSportsEvent単体ブロックの並びから、
+        # ItemList(itemListElement[].item がSportsEvent)1ブロックへ変更。両形式に対応。
+        if isinstance(block, dict) and block.get("@type") == "ItemList":
+            events = [
+                el.get("item") for el in block.get("itemListElement", []) if isinstance(el, dict)
+            ]
+        else:
+            events = [block]
+        for ev in events:
+            if not isinstance(ev, dict) or not isinstance(ev.get("url"), str):
+                continue
+            slug = urllib.parse.unquote(ev["url"].rstrip("/").split("/")[-1])
+            ld_by_id[slug] = ev
 
     matches = []
     for m in MATCH_RE.finditer(html):
