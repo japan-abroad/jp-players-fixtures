@@ -22383,6 +22383,206 @@
           "team_id": 1603
         }
       ]
+    },
+    {
+      "fixture_id": "Fdfj2EnpEsgp8pMqyUz_w",
+      "kickoff_utc": "2026-12-19T12:00:00.000Z",
+      "venue": "Millerntor Stadion",
+      "league_name": "2. ブンデスリーガ",
+      "country_code": "",
+      "country_ja": "ドイツ",
+      "round": null,
+      "status": "RESULT",
+      "home_team_id": "85jtaw5dcxxx1yp8te6axh3p8",
+      "home_team": "ザンクト・パウリ",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/YCnZutmtKXxugkoQrOOYu.png",
+      "home_score": 1,
+      "away_team_id": "f0w62l8zql3tukxsy8fqwp72x",
+      "away_team": "ヘルタ・ベルリン",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/opVHne8TMiWIGkEf8ODEo.png",
+      "away_score": 4,
+      "jp_players": [
+        {
+          "name": "原大智",
+          "team_id": 186
+        },
+        {
+          "name": "藤田譲瑠チマ",
+          "team_id": 186
+        },
+        {
+          "name": "安藤智哉",
+          "team_id": 186
+        }
+      ]
+    },
+    {
+      "fixture_id": "kJfjASISoWcMebhrEG1Ij",
+      "kickoff_utc": "2026-12-19T12:00:00.000Z",
+      "venue": "Volkswagen Arena",
+      "league_name": "2. ブンデスリーガ",
+      "country_code": "",
+      "country_ja": "ドイツ",
+      "round": null,
+      "status": "RESULT",
+      "home_team_id": "a8l3w3n0j99qjlsxj3jnmgkz1",
+      "home_team": "ヴォルフスブルク",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/uuyRmnZ3_NWIJQcF3Gm33.png",
+      "home_score": 1,
+      "away_team_id": "bdlavlqj0dshxnepyfanzwu47",
+      "away_team": "アルミニア・ビーレフェルト",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/TmsD_6kN5CcYrJUpmWtsd.png",
+      "away_score": 1,
+      "jp_players": [
+        {
+          "name": "塩貝健人",
+          "team_id": 161
+        }
+      ]
+    },
+    {
+      "fixture_id": "kM1cRQ0-Fw7w1_CxXifS0",
+      "kickoff_utc": "2026-12-19T12:30:00.000Z",
+      "venue": "St Andrew's Knighthead Park",
+      "league_name": "EFLチャンピオンシップ",
+      "country_code": "eng",
+      "country_ja": "イングランド",
+      "round": null,
+      "status": "RESULT",
+      "home_team_id": "8kreqtde5jdktcib0kg7dknac",
+      "home_team": "バーミンガム・シティ",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/oxgNbLsfDJjsdCsBkG3mt.png",
+      "home_score": 0,
+      "away_team_id": "4txjdaqveermfryvbfrr4taf7",
+      "away_team": "ウェストハム",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/6LOxcG75xx70FLdFFw4g_.png",
+      "away_score": 2,
+      "jp_players": [
+        {
+          "name": "古橋亨梧",
+          "team_id": 54
+        },
+        {
+          "name": "藤本寛也",
+          "team_id": 54
+        },
+        {
+          "name": "岩田智輝",
+          "team_id": 54
+        }
+      ]
+    },
+    {
+      "fixture_id": "uE8YuGD_l-CWJhzN9iyhJ",
+      "kickoff_utc": "2026-12-19T12:30:00.000Z",
+      "venue": "Vicarage Road Stadium",
+      "league_name": "EFLチャンピオンシップ",
+      "country_code": "eng",
+      "country_ja": "イングランド",
+      "round": null,
+      "status": "RESULT",
+      "home_team_id": "4t83rqbdbekinxl5fz2ygsyta",
+      "home_team": "ワトフォード",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/2o4rheiRHWteHhk1pPQyj.png",
+      "home_score": 3,
+      "away_team_id": "69t8imcdaqlgfbds2p58596my",
+      "away_team": "ボルトン・ワンダラーズ",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/5w2Y74GKs1NpAHtOoPebj.png",
+      "away_score": 2,
+      "jp_players": [
+        {
+          "name": "伊藤敦樹",
+          "team_id": 68
+        }
+      ]
+    },
+    {
+      "fixture_id": "cfH_Ssu8UzO7BvAhCnsGe",
+      "kickoff_utc": "2026-12-19T13:00:00.000Z",
+      "venue": "Estadi Nova Creu Alta",
+      "league_name": "セグンダ・ディビシオン",
+      "country_code": "",
+      "country_ja": "スペイン",
+      "round": null,
+      "status": "RESULT",
+      "home_team_id": "55twm9j9y3hvwk7hlk1vi6zst",
+      "home_team": "サバデル",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/QyXA8u9SfT3DAV8xhdfhj.png",
+      "home_score": 2,
+      "away_team_id": "1ae3awgwm3i1jds5tfct5441j",
+      "away_team": "ラス・パルマス",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/ZTBgC4AxJC7L7vwYWMNXX.png",
+      "away_score": 1,
+      "jp_players": [
+        {
+          "name": "宮代大聖",
+          "team_id": 534
+        }
+      ]
+    },
+    {
+      "fixture_id": "hNpTMnppMuKijROf51D8s",
+      "kickoff_utc": "2026-12-19T14:30:00.000Z",
+      "venue": "BayArena",
+      "league_name": "ブンデスリーガ",
+      "country_code": "ger",
+      "country_ja": "ドイツ",
+      "round": null,
+      "status": "RESULT",
+      "home_team_id": "7ad69ngbpjuyzv96drf8d9sn2",
+      "home_team": "レヴァークーゼン",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/Wg2ASkzrwBrGDNbIQO0o6.png",
+      "home_score": 4,
+      "away_team_id": "c5hderjlkcoaze51e5wgvptk",
+      "away_team": "フランクフルト",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/VXT44RqEExp4MjJms4Bhw.png",
+      "away_score": 1,
+      "jp_players": [
+        {
+          "name": "堂安律",
+          "team_id": 169
+        },
+        {
+          "name": "小杉啓太",
+          "team_id": 169
+        },
+        {
+          "name": "神代慶人",
+          "team_id": 169
+        }
+      ]
+    },
+    {
+      "fixture_id": "xHc_lvRcXhxoeSRg_XeLG",
+      "kickoff_utc": "2026-12-19T14:30:00.000Z",
+      "venue": "MEWA Arena",
+      "league_name": "ブンデスリーガ",
+      "country_code": "ger",
+      "country_ja": "ドイツ",
+      "round": null,
+      "status": "RESULT",
+      "home_team_id": "1c7qokc1j5z50cjj4tcu32haa",
+      "home_team": "マインツ",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/6qhpGye-8kKzKbtBEYifl.png",
+      "home_score": 2,
+      "away_team_id": "8q1ul09cygzswb7tb456bmifv",
+      "away_team": "ケルン",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/va9ZVoPdJFEpx45L7wId7.png",
+      "away_score": 2,
+      "jp_players": [
+        {
+          "name": "佐野海舟",
+          "team_id": 164
+        },
+        {
+          "name": "川﨑颯太",
+          "team_id": 164
+        },
+        {
+          "name": "川崎颯太",
+          "team_id": 164
+        }
+      ]
     }
   ]
 }
