@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T20:58:11.426201+00:00",
+  "fetched_at": "2026-12-20T03:59:18.910910+00:00",
   "clubs": [
     {
       "team_id": 167,
@@ -105,38 +105,6 @@
       ],
       "matches": [
         {
-          "fixture_id": "JKwvqsI4NJnVQeNYVpOy-",
-          "kickoff_utc": "2026-12-12T17:15:00.000Z",
-          "venue": "Easi Arena",
-          "league_name": "ベルギー・プロリーグ",
-          "country_code": "bel",
-          "country_ja": "ベルギー",
-          "round": null,
-          "status": "RESULT",
-          "home_team_id": "75b9wl3zixoytzcmvwavlp46i",
-          "home_team": "ラ・ルヴィエール",
-          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/lQTkuSqRIpbXU0pp8WYJP.png",
-          "home_score": 2,
-          "away_team_id": "7zibyotq1x1hq6pmgibhr0e6s",
-          "away_team": "アントワープ",
-          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/fVhnEKVa7YPQsTWzGVyJP.png",
-          "away_score": 2,
-          "jp_players": [
-            {
-              "name": "安藤晃希",
-              "team_id": 740
-            },
-            {
-              "name": "野澤大志ブランドン",
-              "team_id": 740
-            },
-            {
-              "name": "綱島悠斗",
-              "team_id": 740
-            }
-          ]
-        },
-        {
           "fixture_id": "-88bd418aYTMtafZ50IRW",
           "kickoff_utc": "2026-12-18T19:45:00.000Z",
           "venue": "Bosuil Stadion",
@@ -189,7 +157,32 @@
           "position": null
         }
       ],
-      "matches": []
+      "matches": [
+        {
+          "fixture_id": "x8mkzVZJw1JxYQuCVUdri",
+          "kickoff_utc": "2026-12-19T20:30:00.000Z",
+          "venue": "Municipal de Arouca",
+          "league_name": "プリメイラ・リーガ",
+          "country_code": "",
+          "country_ja": "ポルトガル",
+          "round": null,
+          "status": "RESULT",
+          "home_team_id": "dich5v7sw466smbqap0d9rbyj",
+          "home_team": "アロウカ",
+          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/mrffyeyzLA8UGck9pymVN.png",
+          "home_score": 1,
+          "away_team_id": "ewsf6evtguu9j7k6js4tlgl89",
+          "away_team": "カーザ・ピア",
+          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/d4Lzu3Yd5i-ebkjkFv88I.png",
+          "away_score": 1,
+          "jp_players": [
+            {
+              "name": "福井太智",
+              "team_id": 240
+            }
+          ]
+        }
+      ]
     },
     {
       "team_id": 66,
@@ -252,6 +245,34 @@
             {
               "name": "鈴木彩艶",
               "team_id": 66
+            }
+          ]
+        },
+        {
+          "fixture_id": "aZfBLrDjSTrU1Zpgsf_wT",
+          "kickoff_utc": "2026-12-26T12:30:00.000Z",
+          "venue": "Villa Park",
+          "league_name": "プレミアリーグ",
+          "country_code": "eng",
+          "country_ja": "イングランド",
+          "round": null,
+          "status": "FIXTURE",
+          "home_team_id": "b496gs285it6bheuikox6z9mj",
+          "home_team": "アストン・ヴィラ",
+          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/SF8AxfgUS_KjL5IYozgP8.png",
+          "home_score": null,
+          "away_team_id": "48gk2hpqtsl6p9sx9kjhaydq4",
+          "away_team": "リーズ",
+          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/yI1Vf-yN82FyzdH-c_QyJ.png",
+          "away_score": null,
+          "jp_players": [
+            {
+              "name": "鈴木彩艶",
+              "team_id": 66
+            },
+            {
+              "name": "田中碧",
+              "team_id": 63
             }
           ]
         }
@@ -370,38 +391,6 @@
       ],
       "matches": [
         {
-          "fixture_id": "RfXUkT0WoRHDmXquiNjgM",
-          "kickoff_utc": "2026-12-12T15:00:00.000Z",
-          "venue": null,
-          "league_name": "チャレンジャー・プロ・リーグ",
-          "country_code": "",
-          "country_ja": "ベルギー",
-          "round": null,
-          "status": "RESULT",
-          "home_team_id": "jb4xejoxjfk5a0a50bo8hvst",
-          "home_team": "セラン",
-          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/823bp2pTtX5SQ3AzMOTHc.png",
-          "home_score": 1,
-          "away_team_id": "cyrrlv6l1onld5x247w1q1jlr",
-          "away_team": "ベールスホット",
-          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/q0YafJzPsUpp6GkXAsXgK.png",
-          "away_score": 2,
-          "jp_players": [
-            {
-              "name": "永長鷹虎",
-              "team_id": 263
-            },
-            {
-              "name": "ポープ・ウィリアム",
-              "team_id": 263
-            },
-            {
-              "name": "原口元気",
-              "team_id": 263
-            }
-          ]
-        },
-        {
           "fixture_id": "ONO6PyM1DUWSJXaK8wOng",
           "kickoff_utc": "2026-12-16T19:00:00.000Z",
           "venue": null,
@@ -456,38 +445,6 @@
       ],
       "matches": [
         {
-          "fixture_id": "HlmwtBbE_NcWFacGe7LIU",
-          "kickoff_utc": "2026-12-12T15:00:00.000Z",
-          "venue": "Fratton Park",
-          "league_name": "EFLチャンピオンシップ",
-          "country_code": "eng",
-          "country_ja": "イングランド",
-          "round": null,
-          "status": "RESULT",
-          "home_team_id": "80jtkz2echk6yyyb9e2595cxr",
-          "home_team": "ポーツマス",
-          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/lLP7mx6Y24aptFGyXblZ9.png",
-          "home_score": 0,
-          "away_team_id": "8kreqtde5jdktcib0kg7dknac",
-          "away_team": "バーミンガム・シティ",
-          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/oxgNbLsfDJjsdCsBkG3mt.png",
-          "away_score": 1,
-          "jp_players": [
-            {
-              "name": "古橋亨梧",
-              "team_id": 54
-            },
-            {
-              "name": "藤本寛也",
-              "team_id": 54
-            },
-            {
-              "name": "岩田智輝",
-              "team_id": 54
-            }
-          ]
-        },
-        {
           "fixture_id": "kM1cRQ0-Fw7w1_CxXifS0",
           "kickoff_utc": "2026-12-19T12:30:00.000Z",
           "venue": "St Andrew's Knighthead Park",
@@ -505,6 +462,46 @@
           "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/6LOxcG75xx70FLdFFw4g_.png",
           "away_score": 2,
           "jp_players": [
+            {
+              "name": "古橋亨梧",
+              "team_id": 54
+            },
+            {
+              "name": "藤本寛也",
+              "team_id": 54
+            },
+            {
+              "name": "岩田智輝",
+              "team_id": 54
+            }
+          ]
+        },
+        {
+          "fixture_id": "m-RlB6CuKYghcpydHd_I-",
+          "kickoff_utc": "2026-12-26T15:00:00.000Z",
+          "venue": "Ewood Park",
+          "league_name": "EFLチャンピオンシップ",
+          "country_code": "eng",
+          "country_ja": "イングランド",
+          "round": null,
+          "status": "FIXTURE",
+          "home_team_id": "ep3im6aygoatju4u3ws8v3mog",
+          "home_team": "ブラックバーン・ローヴァーズ",
+          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/sy4XJnXzOVBxyLLGWZbzu.png",
+          "home_score": null,
+          "away_team_id": "8kreqtde5jdktcib0kg7dknac",
+          "away_team": "バーミンガム・シティ",
+          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/oxgNbLsfDJjsdCsBkG3mt.png",
+          "away_score": null,
+          "jp_players": [
+            {
+              "name": "森下龍矢",
+              "team_id": 67
+            },
+            {
+              "name": "大橋祐紀",
+              "team_id": 67
+            },
             {
               "name": "古橋亨梧",
               "team_id": 54
@@ -538,34 +535,6 @@
       ],
       "matches": [
         {
-          "fixture_id": "8svCUBeO58ajWy9iMytwC",
-          "kickoff_utc": "2026-12-12T15:00:00.000Z",
-          "venue": "Ewood Park",
-          "league_name": "EFLチャンピオンシップ",
-          "country_code": "eng",
-          "country_ja": "イングランド",
-          "round": null,
-          "status": "RESULT",
-          "home_team_id": "ep3im6aygoatju4u3ws8v3mog",
-          "home_team": "ブラックバーン・ローヴァーズ",
-          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/sy4XJnXzOVBxyLLGWZbzu.png",
-          "home_score": 0,
-          "away_team_id": "3ptd7zlc5isrongig0wij2id4",
-          "away_team": "ダービー・カウンティ",
-          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/sNwPOrBM1zooGa-en8nZa.png",
-          "away_score": 1,
-          "jp_players": [
-            {
-              "name": "森下龍矢",
-              "team_id": 67
-            },
-            {
-              "name": "大橋祐紀",
-              "team_id": 67
-            }
-          ]
-        },
-        {
           "fixture_id": "PJk_MKylzIgt_9NbxDfu8",
           "kickoff_utc": "2026-12-19T15:00:00.000Z",
           "venue": "St. Mary's Stadium",
@@ -594,6 +563,46 @@
             {
               "name": "大橋祐紀",
               "team_id": 67
+            }
+          ]
+        },
+        {
+          "fixture_id": "m-RlB6CuKYghcpydHd_I-",
+          "kickoff_utc": "2026-12-26T15:00:00.000Z",
+          "venue": "Ewood Park",
+          "league_name": "EFLチャンピオンシップ",
+          "country_code": "eng",
+          "country_ja": "イングランド",
+          "round": null,
+          "status": "FIXTURE",
+          "home_team_id": "ep3im6aygoatju4u3ws8v3mog",
+          "home_team": "ブラックバーン・ローヴァーズ",
+          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/sy4XJnXzOVBxyLLGWZbzu.png",
+          "home_score": null,
+          "away_team_id": "8kreqtde5jdktcib0kg7dknac",
+          "away_team": "バーミンガム・シティ",
+          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/oxgNbLsfDJjsdCsBkG3mt.png",
+          "away_score": null,
+          "jp_players": [
+            {
+              "name": "森下龍矢",
+              "team_id": 67
+            },
+            {
+              "name": "大橋祐紀",
+              "team_id": 67
+            },
+            {
+              "name": "古橋亨梧",
+              "team_id": 54
+            },
+            {
+              "name": "藤本寛也",
+              "team_id": 54
+            },
+            {
+              "name": "岩田智輝",
+              "team_id": 54
             }
           ]
         }
@@ -634,6 +643,34 @@
               "team_id": 68
             }
           ]
+        },
+        {
+          "fixture_id": "K85ky3g6NN-MdvxS3zYVR",
+          "kickoff_utc": "2026-12-26T12:30:00.000Z",
+          "venue": "Toughsheet Community Stadium",
+          "league_name": "EFLチャンピオンシップ",
+          "country_code": "eng",
+          "country_ja": "イングランド",
+          "round": null,
+          "status": "FIXTURE",
+          "home_team_id": "69t8imcdaqlgfbds2p58596my",
+          "home_team": "ボルトン・ワンダラーズ",
+          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/5w2Y74GKs1NpAHtOoPebj.png",
+          "home_score": null,
+          "away_team_id": "64bxxwu2mv2qqlv0monbkj1om",
+          "away_team": "バーンリー",
+          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/64bxxwu2mv2qqlv0monbkj1om.png",
+          "away_score": null,
+          "jp_players": [
+            {
+              "name": "伊藤敦樹",
+              "team_id": 68
+            },
+            {
+              "name": "旗手怜央",
+              "team_id": 44
+            }
+          ]
         }
       ]
     },
@@ -661,54 +698,6 @@
         }
       ],
       "matches": [
-        {
-          "fixture_id": "NwePB6fkm4dlIa0gBmfUu",
-          "kickoff_utc": "2026-12-12T17:30:00.000Z",
-          "venue": "Ista-Borussia-Park",
-          "league_name": "ブンデスリーガ",
-          "country_code": "ger",
-          "country_ja": "ドイツ",
-          "round": null,
-          "status": "RESULT",
-          "home_team_id": "go76xxm0xyfgqt1h6tcrtimm",
-          "home_team": "ボルシアMG",
-          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/lTE0r30Oa9jx_odSoLIAB.png",
-          "home_score": 2,
-          "away_team_id": "c5hderjlkcoaze51e5wgvptk",
-          "away_team": "フランクフルト",
-          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/VXT44RqEExp4MjJms4Bhw.png",
-          "away_score": 2,
-          "jp_players": [
-            {
-              "name": "板倉滉",
-              "team_id": 163
-            },
-            {
-              "name": "町野修斗",
-              "team_id": 163
-            },
-            {
-              "name": "宇野禅斗",
-              "team_id": 163
-            },
-            {
-              "name": "橋岡大樹",
-              "team_id": 163
-            },
-            {
-              "name": "堂安律",
-              "team_id": 169
-            },
-            {
-              "name": "小杉啓太",
-              "team_id": 169
-            },
-            {
-              "name": "神代慶人",
-              "team_id": 169
-            }
-          ]
-        },
         {
           "fixture_id": "adMXXGjQpIWnVg3G-oO3W",
           "kickoff_utc": "2026-12-20T18:30:00.000Z",
@@ -838,6 +827,30 @@
               "team_id": 57
             }
           ]
+        },
+        {
+          "fixture_id": "vLI4BCGPSwNTtvuqGKsvG",
+          "kickoff_utc": "2026-12-26T15:00:00.000Z",
+          "venue": "Craven Cottage",
+          "league_name": "プレミアリーグ",
+          "country_code": "eng",
+          "country_ja": "イングランド",
+          "round": null,
+          "status": "FIXTURE",
+          "home_team_id": "hzqh7z0mdl3v7gwete66syxp",
+          "home_team": "フラム",
+          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/xpQqGqcOSkutIuwavfaZm.png",
+          "home_score": null,
+          "away_team_id": "e5p0ehyguld7egzhiedpdnc3w",
+          "away_team": "ブライトン",
+          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/x2_sBt8rCIuOh3GPS7TZW.png",
+          "away_score": null,
+          "jp_players": [
+            {
+              "name": "三笘薫",
+              "team_id": 51
+            }
+          ]
         }
       ]
     },
@@ -867,30 +880,6 @@
       ],
       "matches": [
         {
-          "fixture_id": "s6w__4O10Nh5eHYSn5Qom",
-          "kickoff_utc": "2026-12-12T15:00:00.000Z",
-          "venue": "Bramall Lane",
-          "league_name": "EFLチャンピオンシップ",
-          "country_code": "eng",
-          "country_ja": "イングランド",
-          "round": null,
-          "status": "RESULT",
-          "home_team_id": "bws31egwjda253q9lvykgnivo",
-          "home_team": "シェフィールド・ユナイテッド",
-          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/k8IBtXe80N9TT03oIbd3s.png",
-          "home_score": 3,
-          "away_team_id": "64bxxwu2mv2qqlv0monbkj1om",
-          "away_team": "バーンリー",
-          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/64bxxwu2mv2qqlv0monbkj1om.png",
-          "away_score": 0,
-          "jp_players": [
-            {
-              "name": "旗手怜央",
-              "team_id": 44
-            }
-          ]
-        },
-        {
           "fixture_id": "HdoPriG_q_7P63l6iD-Eu",
           "kickoff_utc": "2026-12-19T15:00:00.000Z",
           "venue": "Turf Moor",
@@ -913,6 +902,34 @@
               "team_id": 44
             }
           ]
+        },
+        {
+          "fixture_id": "K85ky3g6NN-MdvxS3zYVR",
+          "kickoff_utc": "2026-12-26T12:30:00.000Z",
+          "venue": "Toughsheet Community Stadium",
+          "league_name": "EFLチャンピオンシップ",
+          "country_code": "eng",
+          "country_ja": "イングランド",
+          "round": null,
+          "status": "FIXTURE",
+          "home_team_id": "69t8imcdaqlgfbds2p58596my",
+          "home_team": "ボルトン・ワンダラーズ",
+          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/5w2Y74GKs1NpAHtOoPebj.png",
+          "home_score": null,
+          "away_team_id": "64bxxwu2mv2qqlv0monbkj1om",
+          "away_team": "バーンリー",
+          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/64bxxwu2mv2qqlv0monbkj1om.png",
+          "away_score": null,
+          "jp_players": [
+            {
+              "name": "伊藤敦樹",
+              "team_id": 68
+            },
+            {
+              "name": "旗手怜央",
+              "team_id": 44
+            }
+          ]
         }
       ]
     },
@@ -928,30 +945,6 @@
         }
       ],
       "matches": [
-        {
-          "fixture_id": "62G_ZZzCIkJ9XlzEMmupv",
-          "kickoff_utc": "2026-12-12T14:00:00.000Z",
-          "venue": "Unipol Domus",
-          "league_name": "セリエA",
-          "country_code": "ita",
-          "country_ja": "イタリア",
-          "round": null,
-          "status": "RESULT",
-          "home_team_id": "5rwlg5cfv1hu7yf0ek1zxpzy3",
-          "home_team": "カリアリ",
-          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/oeoeoYnFLzDCEXp3_Dwnd.png",
-          "home_score": 0,
-          "away_team_id": "565sm63rjm2y7xeae0dcdbtnu",
-          "away_team": "ヴェネツィア",
-          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/9MYD9YA5QnBAMIG3Kig6B.png",
-          "away_score": 0,
-          "jp_players": [
-            {
-              "name": "菅原由勢",
-              "team_id": 490
-            }
-          ]
-        },
         {
           "fixture_id": "RMZxJmsO0E-HV1UGCCKFz",
           "kickoff_utc": "2026-12-20T14:00:00.000Z",
@@ -1007,6 +1000,66 @@
           "away_team": "シャルルロワ",
           "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/920raeoumft3q2wmvc296uceo.png",
           "away_score": 0,
+          "jp_players": [
+            {
+              "name": "名和田我空",
+              "team_id": 736
+            }
+          ]
+        },
+        {
+          "fixture_id": "fZ5nmCGgoTFaz9lWy5qRU",
+          "kickoff_utc": "2026-12-19T19:45:00.000Z",
+          "venue": "Stade du Pays de Charleroi",
+          "league_name": "ベルギー・プロリーグ",
+          "country_code": "bel",
+          "country_ja": "ベルギー",
+          "round": null,
+          "status": "RESULT",
+          "home_team_id": "920raeoumft3q2wmvc296uceo",
+          "home_team": "シャルルロワ",
+          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/920raeoumft3q2wmvc296uceo.png",
+          "home_score": 2,
+          "away_team_id": "89xivtxk59uzvhdsd6miao6tm",
+          "away_team": "ゲンク",
+          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/TCTywfM_sDlCVIB5n9TfL.png",
+          "away_score": 3,
+          "jp_players": [
+            {
+              "name": "名和田我空",
+              "team_id": 736
+            },
+            {
+              "name": "伊東純也",
+              "team_id": 742
+            },
+            {
+              "name": "吉永夢希",
+              "team_id": 742
+            },
+            {
+              "name": "横山歩夢",
+              "team_id": 742
+            }
+          ]
+        },
+        {
+          "fixture_id": "7zmsjw1-ESrJrKUkgjIEO",
+          "kickoff_utc": "2026-12-26T12:30:00.000Z",
+          "venue": "Jan Breydel Stadion",
+          "league_name": "ベルギー・プロリーグ",
+          "country_code": "bel",
+          "country_ja": "ベルギー",
+          "round": null,
+          "status": "FIXTURE",
+          "home_team_id": "1oyb7oym5nwzny8vxf03szd2h",
+          "home_team": "クラブ・ブルッヘ",
+          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/kE23MWjMXI9t9oQaK4wzZ.png",
+          "home_score": null,
+          "away_team_id": "920raeoumft3q2wmvc296uceo",
+          "away_team": "シャルルロワ",
+          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/920raeoumft3q2wmvc296uceo.png",
+          "away_score": null,
           "jp_players": [
             {
               "name": "名和田我空",
@@ -1221,54 +1274,6 @@
         }
       ],
       "matches": [
-        {
-          "fixture_id": "NwePB6fkm4dlIa0gBmfUu",
-          "kickoff_utc": "2026-12-12T17:30:00.000Z",
-          "venue": "Ista-Borussia-Park",
-          "league_name": "ブンデスリーガ",
-          "country_code": "ger",
-          "country_ja": "ドイツ",
-          "round": null,
-          "status": "RESULT",
-          "home_team_id": "go76xxm0xyfgqt1h6tcrtimm",
-          "home_team": "ボルシアMG",
-          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/lTE0r30Oa9jx_odSoLIAB.png",
-          "home_score": 2,
-          "away_team_id": "c5hderjlkcoaze51e5wgvptk",
-          "away_team": "フランクフルト",
-          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/VXT44RqEExp4MjJms4Bhw.png",
-          "away_score": 2,
-          "jp_players": [
-            {
-              "name": "板倉滉",
-              "team_id": 163
-            },
-            {
-              "name": "町野修斗",
-              "team_id": 163
-            },
-            {
-              "name": "宇野禅斗",
-              "team_id": 163
-            },
-            {
-              "name": "橋岡大樹",
-              "team_id": 163
-            },
-            {
-              "name": "堂安律",
-              "team_id": 169
-            },
-            {
-              "name": "小杉啓太",
-              "team_id": 169
-            },
-            {
-              "name": "神代慶人",
-              "team_id": 169
-            }
-          ]
-        },
         {
           "fixture_id": "hNpTMnppMuKijROf51D8s",
           "kickoff_utc": "2026-12-19T14:30:00.000Z",
@@ -1808,7 +1813,44 @@
           "position": null
         }
       ],
-      "matches": []
+      "matches": [
+        {
+          "fixture_id": "fZ5nmCGgoTFaz9lWy5qRU",
+          "kickoff_utc": "2026-12-19T19:45:00.000Z",
+          "venue": "Stade du Pays de Charleroi",
+          "league_name": "ベルギー・プロリーグ",
+          "country_code": "bel",
+          "country_ja": "ベルギー",
+          "round": null,
+          "status": "RESULT",
+          "home_team_id": "920raeoumft3q2wmvc296uceo",
+          "home_team": "シャルルロワ",
+          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/920raeoumft3q2wmvc296uceo.png",
+          "home_score": 2,
+          "away_team_id": "89xivtxk59uzvhdsd6miao6tm",
+          "away_team": "ゲンク",
+          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/TCTywfM_sDlCVIB5n9TfL.png",
+          "away_score": 3,
+          "jp_players": [
+            {
+              "name": "名和田我空",
+              "team_id": 736
+            },
+            {
+              "name": "伊東純也",
+              "team_id": 742
+            },
+            {
+              "name": "吉永夢希",
+              "team_id": 742
+            },
+            {
+              "name": "横山歩夢",
+              "team_id": 742
+            }
+          ]
+        }
+      ]
     },
     {
       "team_id": 631,
@@ -1942,38 +1984,6 @@
       ],
       "matches": [
         {
-          "fixture_id": "f-u9mVVKPvy_HG3_6U9gD",
-          "kickoff_utc": "2026-12-12T12:00:00.000Z",
-          "venue": "Holstein Stadion",
-          "league_name": "2. ブンデスリーガ",
-          "country_code": "",
-          "country_ja": "ドイツ",
-          "round": null,
-          "status": "RESULT",
-          "home_team_id": "6zwg0wxjie31da2i4wwh2h4ho",
-          "home_team": "ホルシュタイン・キール",
-          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/U8Lt3S9wunasRCGu7EcmE.png",
-          "home_score": 4,
-          "away_team_id": "5lidfwkteyu9dj9ysmdq2v4tk",
-          "away_team": "ハノーファー96",
-          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/VEerMLm6Q3BdwPCb-4svz.png",
-          "away_score": 0,
-          "jp_players": [
-            {
-              "name": "松田隼風",
-              "team_id": 166
-            },
-            {
-              "name": "横田大祐",
-              "team_id": 166
-            },
-            {
-              "name": "碇明日麻",
-              "team_id": 166
-            }
-          ]
-        },
-        {
           "fixture_id": "lD45lx3CZzC32p3O3pBwr",
           "kickoff_utc": "2026-12-20T12:30:00.000Z",
           "venue": "Heinz von Heiden-Arena",
@@ -2066,6 +2076,34 @@
               "team_id": 64
             }
           ]
+        },
+        {
+          "fixture_id": "UlgAG3MTE4x2hYn2QhrUd",
+          "kickoff_utc": "2026-12-26T17:30:00.000Z",
+          "venue": "The MKM Stadium",
+          "league_name": "プレミアリーグ",
+          "country_code": "eng",
+          "country_ja": "イングランド",
+          "round": null,
+          "status": "FIXTURE",
+          "home_team_id": "f0figafm2v9h8ofo6slajj7xf",
+          "home_team": "ハル・シティ",
+          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/4dxehcpeh1TAWVjVMOcR6.png",
+          "home_score": null,
+          "away_team_id": "c8h9bw1l82s06h77xxrelzhur",
+          "away_team": "リヴァプール",
+          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/tmZv8dlClMWNkgWchYra-.png",
+          "away_score": null,
+          "jp_players": [
+            {
+              "name": "守田英正",
+              "team_id": 64
+            },
+            {
+              "name": "遠藤航",
+              "team_id": 40
+            }
+          ]
         }
       ]
     },
@@ -2081,30 +2119,6 @@
         }
       ],
       "matches": [
-        {
-          "fixture_id": "PcnJ6YNEiw6GPJi7TM5Ut",
-          "kickoff_utc": "2026-12-12T15:00:00.000Z",
-          "venue": "Portman Road",
-          "league_name": "プレミアリーグ",
-          "country_code": "eng",
-          "country_ja": "イングランド",
-          "round": null,
-          "status": "RESULT",
-          "home_team_id": "8b523ujgl21tbc01me65q0aoh",
-          "home_team": "イプスウィッチ・タウン",
-          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/ZWmsNQhTdI0Wt_JV1ja44.png",
-          "home_score": 0,
-          "away_team_id": "7vn2i2kd35zuetw6b38gw9jsz",
-          "away_team": "ニューカッスル",
-          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/QOXsJUYUPSZUGRUtXpb3-.png",
-          "away_score": 3,
-          "jp_players": [
-            {
-              "name": "前田大然",
-              "team_id": 57
-            }
-          ]
-        },
         {
           "fixture_id": "xVGT7D4C_Y6l30cJGFf44",
           "kickoff_utc": "2026-12-20T14:00:00.000Z",
@@ -2127,6 +2141,30 @@
               "name": "三笘薫",
               "team_id": 51
             },
+            {
+              "name": "前田大然",
+              "team_id": 57
+            }
+          ]
+        },
+        {
+          "fixture_id": "V6XPxt6EmjzWI11_qjTcJ",
+          "kickoff_utc": "2026-12-26T15:00:00.000Z",
+          "venue": "Portman Road",
+          "league_name": "プレミアリーグ",
+          "country_code": "eng",
+          "country_ja": "イングランド",
+          "round": null,
+          "status": "FIXTURE",
+          "home_team_id": "8b523ujgl21tbc01me65q0aoh",
+          "home_team": "イプスウィッチ・タウン",
+          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/ZWmsNQhTdI0Wt_JV1ja44.png",
+          "home_score": null,
+          "away_team_id": "7yx5dqhhphyvfisohikodajhv",
+          "away_team": "ブレントフォード",
+          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/7IggGbTnCJdFdqhVmimaV.png",
+          "away_score": null,
+          "jp_players": [
             {
               "name": "前田大然",
               "team_id": 57
@@ -2284,6 +2322,46 @@
               "team_id": 631
             }
           ]
+        },
+        {
+          "fixture_id": "JEMt_N5MWFYcpx31D5yxh",
+          "kickoff_utc": "2026-12-26T17:15:00.000Z",
+          "venue": "King Power at Den Dreef",
+          "league_name": "ベルギー・プロリーグ",
+          "country_code": "bel",
+          "country_ja": "ベルギー",
+          "round": null,
+          "status": "FIXTURE",
+          "home_team_id": "bw9wm8pqfzcchumhiwdt2w15c",
+          "home_team": "ルーヴェン",
+          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/rDpLIpnhZ_RXeLL6uySZ_.png",
+          "home_score": null,
+          "away_team_id": "2nhn3ikl1ciq34w3hcp883d6p",
+          "away_team": "ウェステルロー",
+          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/JWW6fbpWZfg0EyC8J2Vvp.png",
+          "away_score": null,
+          "jp_players": [
+            {
+              "name": "荻原拓也",
+              "team_id": 260
+            },
+            {
+              "name": "山田新",
+              "team_id": 260
+            },
+            {
+              "name": "木村誠二",
+              "team_id": 261
+            },
+            {
+              "name": "齋藤俊輔",
+              "team_id": 261
+            },
+            {
+              "name": "坂本一彩",
+              "team_id": 261
+            }
+          ]
         }
       ]
     },
@@ -2299,30 +2377,6 @@
         }
       ],
       "matches": [
-        {
-          "fixture_id": "yML5eB4pApndNnunHGce0",
-          "kickoff_utc": "2026-12-12T15:00:00.000Z",
-          "venue": "Guldensporenstadion",
-          "league_name": "ベルギー・プロリーグ",
-          "country_code": "bel",
-          "country_ja": "ベルギー",
-          "round": null,
-          "status": "RESULT",
-          "home_team_id": "1uk609mhtsfhokhaewjapb26",
-          "home_team": "コルトレイク",
-          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/QVqDTwwFNbRcS6BHnlSmh.png",
-          "home_score": 1,
-          "away_team_id": "30lkpynopz5r9obxg9f6glpqc",
-          "away_team": "ロンメル",
-          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/oj45Zo9ahrabjpOSu5dQ7.png",
-          "away_score": 1,
-          "jp_players": [
-            {
-              "name": "倍井謙",
-              "team_id": 734
-            }
-          ]
-        },
         {
           "fixture_id": "P6yB-su38wxS0M31jPshA",
           "kickoff_utc": "2026-12-20T15:00:00.000Z",
@@ -2346,6 +2400,30 @@
               "team_id": 734
             }
           ]
+        },
+        {
+          "fixture_id": "b63QycT_FB_7639PbUhJp",
+          "kickoff_utc": "2026-12-26T15:00:00.000Z",
+          "venue": "Guldensporenstadion",
+          "league_name": "ベルギー・プロリーグ",
+          "country_code": "bel",
+          "country_ja": "ベルギー",
+          "round": null,
+          "status": "FIXTURE",
+          "home_team_id": "1uk609mhtsfhokhaewjapb26",
+          "home_team": "コルトレイク",
+          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/QVqDTwwFNbRcS6BHnlSmh.png",
+          "home_score": null,
+          "away_team_id": "3ix9om1svhd6obl0mbk1otgop",
+          "away_team": "サークル・ブルッヘ",
+          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/r-MSRxSO9W8LeAcMsfmMU.png",
+          "away_score": null,
+          "jp_players": [
+            {
+              "name": "倍井謙",
+              "team_id": 734
+            }
+          ]
         }
       ]
     },
@@ -2361,30 +2439,6 @@
         }
       ],
       "matches": [
-        {
-          "fixture_id": "9BXlafyEehykl8Mk64Sw1",
-          "kickoff_utc": "2026-12-12T20:00:00.000Z",
-          "venue": "Estadio de Gran Canaria",
-          "league_name": "セグンダ・ディビシオン",
-          "country_code": "",
-          "country_ja": "スペイン",
-          "round": null,
-          "status": "RESULT",
-          "home_team_id": "1ae3awgwm3i1jds5tfct5441j",
-          "home_team": "ラス・パルマス",
-          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/ZTBgC4AxJC7L7vwYWMNXX.png",
-          "home_score": 1,
-          "away_team_id": "i85x3f73lk05edbyia73nybx",
-          "away_team": "セルタB",
-          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/i85x3f73lk05edbyia73nybx.png",
-          "away_score": 1,
-          "jp_players": [
-            {
-              "name": "宮代大聖",
-              "team_id": 534
-            }
-          ]
-        },
         {
           "fixture_id": "cfH_Ssu8UzO7BvAhCnsGe",
           "kickoff_utc": "2026-12-19T13:00:00.000Z",
@@ -2432,38 +2486,6 @@
       ],
       "matches": [
         {
-          "fixture_id": "KHvT6RRvJDa5E1M8BdZEk",
-          "kickoff_utc": "2026-12-12T19:45:00.000Z",
-          "venue": "Stade Oceane",
-          "league_name": "リーグ・アン",
-          "country_code": "fra",
-          "country_ja": "フランス",
-          "round": null,
-          "status": "RESULT",
-          "home_team_id": "23pqcgxu1tip265hbe01kszbt",
-          "home_team": "ル・アーヴル",
-          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/a67G5vS89oz5KUrHZPEgv.png",
-          "home_score": 2,
-          "away_team_id": "bj8hrmj01r3zit0x8r6qm2eu2",
-          "away_team": "ル・マン",
-          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/3pCp5hWHXH-2pxtIfp08X.png",
-          "away_score": 0,
-          "jp_players": [
-            {
-              "name": "水多海斗",
-              "team_id": 111
-            },
-            {
-              "name": "中村草太",
-              "team_id": 111
-            },
-            {
-              "name": "瀬古歩夢",
-              "team_id": 111
-            }
-          ]
-        },
-        {
           "fixture_id": "TF6BbMxPyooeHk3s_vvXy",
           "kickoff_utc": "2026-12-19T17:00:00.000Z",
           "venue": null,
@@ -2510,34 +2532,6 @@
       ],
       "matches": [
         {
-          "fixture_id": "y7mfUS0UlnVrFYFtOdg26",
-          "kickoff_utc": "2026-12-12T15:00:00.000Z",
-          "venue": "Anfield",
-          "league_name": "プレミアリーグ",
-          "country_code": "eng",
-          "country_ja": "イングランド",
-          "round": null,
-          "status": "RESULT",
-          "home_team_id": "c8h9bw1l82s06h77xxrelzhur",
-          "home_team": "リヴァプール",
-          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/tmZv8dlClMWNkgWchYra-.png",
-          "home_score": 0,
-          "away_team_id": "48gk2hpqtsl6p9sx9kjhaydq4",
-          "away_team": "リーズ",
-          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/yI1Vf-yN82FyzdH-c_QyJ.png",
-          "away_score": 0,
-          "jp_players": [
-            {
-              "name": "遠藤航",
-              "team_id": 40
-            },
-            {
-              "name": "田中碧",
-              "team_id": 63
-            }
-          ]
-        },
-        {
           "fixture_id": "yugFlQKbpvY8dhEHsvfO4",
           "kickoff_utc": "2026-12-19T15:00:00.000Z",
           "venue": "Elland Road",
@@ -2555,6 +2549,34 @@
           "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/xpQqGqcOSkutIuwavfaZm.png",
           "away_score": 0,
           "jp_players": [
+            {
+              "name": "田中碧",
+              "team_id": 63
+            }
+          ]
+        },
+        {
+          "fixture_id": "aZfBLrDjSTrU1Zpgsf_wT",
+          "kickoff_utc": "2026-12-26T12:30:00.000Z",
+          "venue": "Villa Park",
+          "league_name": "プレミアリーグ",
+          "country_code": "eng",
+          "country_ja": "イングランド",
+          "round": null,
+          "status": "FIXTURE",
+          "home_team_id": "b496gs285it6bheuikox6z9mj",
+          "home_team": "アストン・ヴィラ",
+          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/SF8AxfgUS_KjL5IYozgP8.png",
+          "home_score": null,
+          "away_team_id": "48gk2hpqtsl6p9sx9kjhaydq4",
+          "away_team": "リーズ",
+          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/yI1Vf-yN82FyzdH-c_QyJ.png",
+          "away_score": null,
+          "jp_players": [
+            {
+              "name": "鈴木彩艶",
+              "team_id": 66
+            },
             {
               "name": "田中碧",
               "team_id": 63
@@ -2638,34 +2660,6 @@
       ],
       "matches": [
         {
-          "fixture_id": "y7mfUS0UlnVrFYFtOdg26",
-          "kickoff_utc": "2026-12-12T15:00:00.000Z",
-          "venue": "Anfield",
-          "league_name": "プレミアリーグ",
-          "country_code": "eng",
-          "country_ja": "イングランド",
-          "round": null,
-          "status": "RESULT",
-          "home_team_id": "c8h9bw1l82s06h77xxrelzhur",
-          "home_team": "リヴァプール",
-          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/tmZv8dlClMWNkgWchYra-.png",
-          "home_score": 0,
-          "away_team_id": "48gk2hpqtsl6p9sx9kjhaydq4",
-          "away_team": "リーズ",
-          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/yI1Vf-yN82FyzdH-c_QyJ.png",
-          "away_score": 0,
-          "jp_players": [
-            {
-              "name": "遠藤航",
-              "team_id": 40
-            },
-            {
-              "name": "田中碧",
-              "team_id": 63
-            }
-          ]
-        },
-        {
           "fixture_id": "dJmW0n54wZN5_m6QunCRQ",
           "kickoff_utc": "2026-12-16T20:00:00.000Z",
           "venue": "Anfield",
@@ -2707,6 +2701,34 @@
           "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/aIA0Q9G89RYrJGmzq0bBN.png",
           "away_score": 1,
           "jp_players": [
+            {
+              "name": "遠藤航",
+              "team_id": 40
+            }
+          ]
+        },
+        {
+          "fixture_id": "UlgAG3MTE4x2hYn2QhrUd",
+          "kickoff_utc": "2026-12-26T17:30:00.000Z",
+          "venue": "The MKM Stadium",
+          "league_name": "プレミアリーグ",
+          "country_code": "eng",
+          "country_ja": "イングランド",
+          "round": null,
+          "status": "FIXTURE",
+          "home_team_id": "f0figafm2v9h8ofo6slajj7xf",
+          "home_team": "ハル・シティ",
+          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/4dxehcpeh1TAWVjVMOcR6.png",
+          "home_score": null,
+          "away_team_id": "c8h9bw1l82s06h77xxrelzhur",
+          "away_team": "リヴァプール",
+          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/tmZv8dlClMWNkgWchYra-.png",
+          "away_score": null,
+          "jp_players": [
+            {
+              "name": "守田英正",
+              "team_id": 64
+            },
             {
               "name": "遠藤航",
               "team_id": 40
@@ -2944,6 +2966,46 @@
               "team_id": 260
             }
           ]
+        },
+        {
+          "fixture_id": "JEMt_N5MWFYcpx31D5yxh",
+          "kickoff_utc": "2026-12-26T17:15:00.000Z",
+          "venue": "King Power at Den Dreef",
+          "league_name": "ベルギー・プロリーグ",
+          "country_code": "bel",
+          "country_ja": "ベルギー",
+          "round": null,
+          "status": "FIXTURE",
+          "home_team_id": "bw9wm8pqfzcchumhiwdt2w15c",
+          "home_team": "ルーヴェン",
+          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/rDpLIpnhZ_RXeLL6uySZ_.png",
+          "home_score": null,
+          "away_team_id": "2nhn3ikl1ciq34w3hcp883d6p",
+          "away_team": "ウェステルロー",
+          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/JWW6fbpWZfg0EyC8J2Vvp.png",
+          "away_score": null,
+          "jp_players": [
+            {
+              "name": "荻原拓也",
+              "team_id": 260
+            },
+            {
+              "name": "山田新",
+              "team_id": 260
+            },
+            {
+              "name": "木村誠二",
+              "team_id": 261
+            },
+            {
+              "name": "齋藤俊輔",
+              "team_id": 261
+            },
+            {
+              "name": "坂本一彩",
+              "team_id": 261
+            }
+          ]
         }
       ]
     },
@@ -3049,34 +3111,6 @@
         }
       ],
       "matches": [
-        {
-          "fixture_id": "M_6r9lVSvFjgHOiT_CfZw",
-          "kickoff_utc": "2026-12-12T19:00:00.000Z",
-          "venue": null,
-          "league_name": "チャレンジャー・プロ・リーグ",
-          "country_code": "",
-          "country_ja": "ベルギー",
-          "round": null,
-          "status": "RESULT",
-          "home_team_id": "bPeZbrlNq4gIzVUQ-5cPV",
-          "home_team": "フラン・ボラン",
-          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/default.png",
-          "home_score": 0,
-          "away_team_id": "cz6529flu1ynqzvmcwzu7ziyn",
-          "away_team": "パトロ・アイスデン・マースメヘレン",
-          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/cz6529flu1ynqzvmcwzu7ziyn.png",
-          "away_score": 1,
-          "jp_players": [
-            {
-              "name": "高岡伶颯",
-              "team_id": 6222
-            },
-            {
-              "name": "笠柳翼",
-              "team_id": 6222
-            }
-          ]
-        },
         {
           "fixture_id": "CZfy5ZhqgaK-_4GGtNTbO",
           "kickoff_utc": "2026-12-13T17:30:00.000Z",
@@ -3237,6 +3271,34 @@
           "away_team": "レアル・ソシエダ",
           "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/kchP1ZTuLSafPtEIbgG1j.png",
           "away_score": 2,
+          "jp_players": [
+            {
+              "name": "久保建英",
+              "team_id": 548
+            },
+            {
+              "name": "喜多壱也",
+              "team_id": 548
+            }
+          ]
+        },
+        {
+          "fixture_id": "hBXL5twnI46gRhCXgt1uu",
+          "kickoff_utc": "2026-12-19T20:00:00.000Z",
+          "venue": "Spotify Camp Nou",
+          "league_name": "ラ・リーガ",
+          "country_code": "esp",
+          "country_ja": "スペイン",
+          "round": null,
+          "status": "RESULT",
+          "home_team_id": "agh9ifb2mw3ivjusgedj7c3fe",
+          "home_team": "バルセロナ",
+          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/L0l02f1V930n1JQzR5Fnt.png",
+          "home_score": 3,
+          "away_team_id": "63f5h8t5e9qm1fqmvfkb23ghh",
+          "away_team": "レアル・ソシエダ",
+          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/kchP1ZTuLSafPtEIbgG1j.png",
+          "away_score": 0,
           "jp_players": [
             {
               "name": "久保建英",
@@ -3427,34 +3489,6 @@
       ],
       "matches": [
         {
-          "fixture_id": "zWoNzxIXnnPUkxmm3wlJS",
-          "kickoff_utc": "2026-12-12T12:00:00.000Z",
-          "venue": "Olympiastadion",
-          "league_name": "2. ブンデスリーガ",
-          "country_code": "",
-          "country_ja": "ドイツ",
-          "round": null,
-          "status": "RESULT",
-          "home_team_id": "f0w62l8zql3tukxsy8fqwp72x",
-          "home_team": "ヘルタ・ベルリン",
-          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/opVHne8TMiWIGkEf8ODEo.png",
-          "home_score": 1,
-          "away_team_id": "1y7e48j8swyafegsucvewse5a",
-          "away_team": "ダルムシュタット",
-          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/Xwi38tAGMjWxwKiv75nwp.png",
-          "away_score": 1,
-          "jp_players": [
-            {
-              "name": "古川陽介",
-              "team_id": 181
-            },
-            {
-              "name": "秋山裕紀",
-              "team_id": 181
-            }
-          ]
-        },
-        {
           "fixture_id": "s1ngqHS8MeLKi8dB-hrUc",
           "kickoff_utc": "2026-12-20T12:30:00.000Z",
           "venue": "Merck-Stadion am Boellenfalltor",
@@ -3497,30 +3531,6 @@
       ],
       "matches": [
         {
-          "fixture_id": "XgqyOZFHcFo0KK0UHjH7j",
-          "kickoff_utc": "2026-12-12T15:00:00.000Z",
-          "venue": "Cardiff City Stadium",
-          "league_name": "EFLチャンピオンシップ",
-          "country_code": "eng",
-          "country_ja": "イングランド",
-          "round": null,
-          "status": "RESULT",
-          "home_team_id": "3ash57c0q2tgok6gvzbsta93",
-          "home_team": "カーディフ・シティ",
-          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/umd_nxcLKjcMu4r_wzEwa.png",
-          "home_score": 4,
-          "away_team_id": "d5ydtvt96bv7fq04yqm2w2632",
-          "away_team": "サウサンプトン",
-          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/d5ydtvt96bv7fq04yqm2w2632.png",
-          "away_score": 1,
-          "jp_players": [
-            {
-              "name": "松木玖生",
-              "team_id": 41
-            }
-          ]
-        },
-        {
           "fixture_id": "PJk_MKylzIgt_9NbxDfu8",
           "kickoff_utc": "2026-12-19T15:00:00.000Z",
           "venue": "St. Mary's Stadium",
@@ -3549,6 +3559,30 @@
             {
               "name": "大橋祐紀",
               "team_id": 67
+            }
+          ]
+        },
+        {
+          "fixture_id": "ZrDn2FI5MYQB3FYwUc0Oe",
+          "kickoff_utc": "2026-12-26T15:00:00.000Z",
+          "venue": "The Valley, Charlton",
+          "league_name": "EFLチャンピオンシップ",
+          "country_code": "eng",
+          "country_ja": "イングランド",
+          "round": null,
+          "status": "FIXTURE",
+          "home_team_id": "2ezfenuwk3y65p8jdbj55xqt0",
+          "home_team": "チャールトン",
+          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/2ezfenuwk3y65p8jdbj55xqt0.png",
+          "home_score": null,
+          "away_team_id": "d5ydtvt96bv7fq04yqm2w2632",
+          "away_team": "サウサンプトン",
+          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/d5ydtvt96bv7fq04yqm2w2632.png",
+          "away_score": null,
+          "jp_players": [
+            {
+              "name": "松木玖生",
+              "team_id": 41
             }
           ]
         }
@@ -3749,30 +3783,6 @@
       ],
       "matches": [
         {
-          "fixture_id": "pADq1Rnxd6pkUfCxTdZGe",
-          "kickoff_utc": "2026-12-13T02:00:00.000Z",
-          "venue": "BC Place",
-          "league_name": "MLS",
-          "country_code": "can",
-          "country_ja": "カナダ",
-          "round": null,
-          "status": "RESULT",
-          "home_team_id": "cdmq2tqfwo5td2ztv1s62bqlf",
-          "home_team": "バンクーバー・ホワイトキャップス",
-          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/Wailo3sq4lEaTbKdnWmPr.png",
-          "home_score": 2,
-          "away_team_id": "7rh4h3y77fl3s7rdqp61si49g",
-          "away_team": "セントルイス・シティSC",
-          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/GmNRaWJ8PW79iyBi2dtLf.png",
-          "away_score": 0,
-          "jp_players": [
-            {
-              "name": "高丘陽平",
-              "team_id": 1603
-            }
-          ]
-        },
-        {
           "fixture_id": "wgLvdgPA98O7RbXo4CXGY",
           "kickoff_utc": "2026-12-19T02:17:00.000Z",
           "venue": "BC Place",
@@ -3827,6 +3837,30 @@
           "away_team": "ハイデンハイム",
           "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/tSseUPD79G2skpPXNq_Pi.png",
           "away_score": 2,
+          "jp_players": [
+            {
+              "name": "三好康児",
+              "team_id": 176
+            }
+          ]
+        },
+        {
+          "fixture_id": "J23dHzd7PobVGiEH7U4Yy",
+          "kickoff_utc": "2026-12-19T19:30:00.000Z",
+          "venue": "Vonovia Ruhrstadion",
+          "league_name": "2. ブンデスリーガ",
+          "country_code": "",
+          "country_ja": "ドイツ",
+          "round": null,
+          "status": "RESULT",
+          "home_team_id": "eq1oq6y61xnzq88zu0cnw131z",
+          "home_team": "ボーフム",
+          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/i_tjaa03pWprsHSG8VcXR.png",
+          "home_score": 2,
+          "away_team_id": "7tsc39uwtnq238hrx6d9zi3xy",
+          "away_team": "マクデブルク",
+          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/prva_zd6mqOhE19OzFjk7.png",
+          "away_score": 3,
           "jp_players": [
             {
               "name": "三好康児",
@@ -3926,1197 +3960,6 @@
     }
   ],
   "matches": [
-    {
-      "fixture_id": "qt2aF4KJMaSuSE9rheT5g",
-      "kickoff_utc": "2026-12-12T10:30:00.000Z",
-      "venue": "Kazim Karabekir Stadium",
-      "league_name": "スュペル・リグ",
-      "country_code": "tur",
-      "country_ja": "トルコ",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "ea2gyhkv6vwmxbxevdb4u3796",
-      "home_team": "エルズルムスポル",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/BZAESNxEiMXmYAqd4lfSV.png",
-      "home_score": 0,
-      "away_team_id": "4idg23egrrvtrbgrg7p5x7bwf",
-      "away_team": "カスムパシャ",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/fEkgOjADIUKz3lgQNPtOp.png",
-      "away_score": 1,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "zWoNzxIXnnPUkxmm3wlJS",
-      "kickoff_utc": "2026-12-12T12:00:00.000Z",
-      "venue": "Olympiastadion",
-      "league_name": "2. ブンデスリーガ",
-      "country_code": "",
-      "country_ja": "ドイツ",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "f0w62l8zql3tukxsy8fqwp72x",
-      "home_team": "ヘルタ・ベルリン",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/opVHne8TMiWIGkEf8ODEo.png",
-      "home_score": 1,
-      "away_team_id": "1y7e48j8swyafegsucvewse5a",
-      "away_team": "ダルムシュタット",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/Xwi38tAGMjWxwKiv75nwp.png",
-      "away_score": 1,
-      "jp_players": [
-        {
-          "name": "古川陽介",
-          "team_id": 181
-        },
-        {
-          "name": "秋山裕紀",
-          "team_id": 181
-        }
-      ]
-    },
-    {
-      "fixture_id": "f-u9mVVKPvy_HG3_6U9gD",
-      "kickoff_utc": "2026-12-12T12:00:00.000Z",
-      "venue": "Holstein Stadion",
-      "league_name": "2. ブンデスリーガ",
-      "country_code": "",
-      "country_ja": "ドイツ",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "6zwg0wxjie31da2i4wwh2h4ho",
-      "home_team": "ホルシュタイン・キール",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/U8Lt3S9wunasRCGu7EcmE.png",
-      "home_score": 4,
-      "away_team_id": "5lidfwkteyu9dj9ysmdq2v4tk",
-      "away_team": "ハノーファー96",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/VEerMLm6Q3BdwPCb-4svz.png",
-      "away_score": 0,
-      "jp_players": [
-        {
-          "name": "松田隼風",
-          "team_id": 166
-        },
-        {
-          "name": "横田大祐",
-          "team_id": 166
-        },
-        {
-          "name": "碇明日麻",
-          "team_id": 166
-        }
-      ]
-    },
-    {
-      "fixture_id": "PpWhMg84sioYl8U9VONjE",
-      "kickoff_utc": "2026-12-12T12:30:00.000Z",
-      "venue": "Deepdale",
-      "league_name": "EFLチャンピオンシップ",
-      "country_code": "eng",
-      "country_ja": "イングランド",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "5kq4izdz28qjaxoa6ujclwghj",
-      "home_team": "プレストン・ノースエンド",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/8PyvE8vSIk0uJBB5TsfaX.png",
-      "home_score": 1,
-      "away_team_id": "cq0jd5ztepqjjeikk5trb15vr",
-      "away_team": "Middlesbrough",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/XHC1S_3mxCFiYGqAvs_KD.png",
-      "away_score": 3,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "Z_bBVFG9KQ2bLqYoMHxt7",
-      "kickoff_utc": "2026-12-12T12:30:00.000Z",
-      "venue": "Loftus Road",
-      "league_name": "EFLチャンピオンシップ",
-      "country_code": "eng",
-      "country_ja": "イングランド",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "72nmbktwvcj3wizfp37yjf0dp",
-      "home_team": "QPR",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/l4wyRCTRwBUfqLfFEPiRH.png",
-      "home_score": 3,
-      "away_team_id": "4t83rqbdbekinxl5fz2ygsyta",
-      "away_team": "ワトフォード",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/2o4rheiRHWteHhk1pPQyj.png",
-      "away_score": 2,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "It3IbxNDH1eyFpJit5lp3",
-      "kickoff_utc": "2026-12-12T12:30:00.000Z",
-      "venue": "Bet365 Stadium",
-      "league_name": "EFLチャンピオンシップ",
-      "country_code": "eng",
-      "country_ja": "イングランド",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "4qioq44vcv619vnyy2rpovk4e",
-      "home_team": "ストーク・シティ",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/CksSkI0fsXoQXePIweq46.png",
-      "home_score": 1,
-      "away_team_id": "d1lhefp805y0rcbjqkpu4fq0n",
-      "away_team": "ウェスト・ブロムウィッチ",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/WyhgzpLL14lIc_EJIt9nK.png",
-      "away_score": 0,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "cMF6qMRvrcCO7YDiJQo-u",
-      "kickoff_utc": "2026-12-12T13:00:00.000Z",
-      "venue": "Estadio Ciudad de Valencia",
-      "league_name": "ラ・リーガ",
-      "country_code": "esp",
-      "country_ja": "スペイン",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "4grc9qgcvusllap8h5j6gc5h5",
-      "home_team": "レバンテ",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/4grc9qgcvusllap8h5j6gc5h5.png",
-      "home_score": 3,
-      "away_team_id": "4dtdjgnpdq9uw4sdutti0vaar",
-      "away_team": "アラベス",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/X6lBTfioqkgJxMwiWveOF.png",
-      "away_score": 3,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "DrWqsc0V7yfdudORSzrlG",
-      "kickoff_utc": "2026-12-12T13:00:00.000Z",
-      "venue": "GAIN Park Stadyumu",
-      "league_name": "スュペル・リグ",
-      "country_code": "tur",
-      "country_ja": "トルコ",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "84fpe0iynjdghwysyo5tizdkk",
-      "home_team": "アランヤスポル",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/AqfqozEIZSFeSeY5c0nb4.png",
-      "home_score": 1,
-      "away_team_id": "dpsnqu7pd2b0shfzjyn5j1znf",
-      "away_team": "サムスンスポル",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/i9nyXw3vI8QAi_uAkg5mN.png",
-      "away_score": 2,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "62G_ZZzCIkJ9XlzEMmupv",
-      "kickoff_utc": "2026-12-12T14:00:00.000Z",
-      "venue": "Unipol Domus",
-      "league_name": "セリエA",
-      "country_code": "ita",
-      "country_ja": "イタリア",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "5rwlg5cfv1hu7yf0ek1zxpzy3",
-      "home_team": "カリアリ",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/oeoeoYnFLzDCEXp3_Dwnd.png",
-      "home_score": 0,
-      "away_team_id": "565sm63rjm2y7xeae0dcdbtnu",
-      "away_team": "ヴェネツィア",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/9MYD9YA5QnBAMIG3Kig6B.png",
-      "away_score": 0,
-      "jp_players": [
-        {
-          "name": "菅原由勢",
-          "team_id": 490
-        }
-      ]
-    },
-    {
-      "fixture_id": "v_MeNSGYj_6xsNvLg-4Ng",
-      "kickoff_utc": "2026-12-12T14:30:00.000Z",
-      "venue": "Signal Iduna Park",
-      "league_name": "ブンデスリーガ",
-      "country_code": "ger",
-      "country_ja": "ドイツ",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "dt4pinj0vw0t0cvz7za6mhmzy",
-      "home_team": "ボルシア・ドルトムント",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/NQmlb_o-k_LwQWMnSW1Hg.png",
-      "home_score": 4,
-      "away_team_id": "ex3psl8e3ajeypwjy4xfltpx6",
-      "away_team": "アウクスブルク",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/JBRg129odj2MlO8MvHhqk.png",
-      "away_score": 2,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "r_3mBwfxsINqTjtkV4GwQ",
-      "kickoff_utc": "2026-12-12T14:30:00.000Z",
-      "venue": "RheinEnergieSTADION",
-      "league_name": "ブンデスリーガ",
-      "country_code": "ger",
-      "country_ja": "ドイツ",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "8q1ul09cygzswb7tb456bmifv",
-      "home_team": "ケルン",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/va9ZVoPdJFEpx45L7wId7.png",
-      "home_score": 4,
-      "away_team_id": "9gefq4dz9b2hl8rqrxwrlrzmp",
-      "away_team": "RBライプツィヒ",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/rkPrAzVr9mc_6tvUQKSOE.png",
-      "away_score": 1,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "6cpqluahYFOw8OJG4yxgJ",
-      "kickoff_utc": "2026-12-12T14:30:00.000Z",
-      "venue": "Home Deluxe Arena",
-      "league_name": "ブンデスリーガ",
-      "country_code": "ger",
-      "country_ja": "ドイツ",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "62ljqd4za2a6svd9wgctg8b53",
-      "home_team": "パーダーボルン",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/nZ9pdGj1Jjpi-ZdPKk7tQ.png",
-      "home_score": 1,
-      "away_team_id": "cig09m7g3wx983agnqgovggoh",
-      "away_team": "エルフェアスベルク",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/EdWwVJxBUdcHZp4_BPGNu.png",
-      "away_score": 4,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "JFXGXXZu-DXFCJ5SpE2kr",
-      "kickoff_utc": "2026-12-12T14:30:00.000Z",
-      "venue": "MHPArena",
-      "league_name": "ブンデスリーガ",
-      "country_code": "ger",
-      "country_ja": "ドイツ",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "3dwlvz6cl4lcavvrg0y2dycrt",
-      "home_team": "シュトゥットガルト",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/3dwlvz6cl4lcavvrg0y2dycrt.png",
-      "home_score": 2,
-      "away_team_id": "a8d2gb2nag8fy0itbuxmcibh2",
-      "away_team": "ウニオン・ベルリン",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/V0bkk-_tyMXeA1S-mMISb.png",
-      "away_score": 1,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "aKhX3v1P5qx56yd0Cy8WG",
-      "kickoff_utc": "2026-12-12T15:00:00.000Z",
-      "venue": "Craven Cottage",
-      "league_name": "プレミアリーグ",
-      "country_code": "eng",
-      "country_ja": "イングランド",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "hzqh7z0mdl3v7gwete66syxp",
-      "home_team": "フラム",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/xpQqGqcOSkutIuwavfaZm.png",
-      "home_score": 0,
-      "away_team_id": "7yx5dqhhphyvfisohikodajhv",
-      "away_team": "ブレントフォード",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/7IggGbTnCJdFdqhVmimaV.png",
-      "away_score": 2,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "PcnJ6YNEiw6GPJi7TM5Ut",
-      "kickoff_utc": "2026-12-12T15:00:00.000Z",
-      "venue": "Portman Road",
-      "league_name": "プレミアリーグ",
-      "country_code": "eng",
-      "country_ja": "イングランド",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "8b523ujgl21tbc01me65q0aoh",
-      "home_team": "イプスウィッチ・タウン",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/ZWmsNQhTdI0Wt_JV1ja44.png",
-      "home_score": 0,
-      "away_team_id": "7vn2i2kd35zuetw6b38gw9jsz",
-      "away_team": "ニューカッスル",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/QOXsJUYUPSZUGRUtXpb3-.png",
-      "away_score": 3,
-      "jp_players": [
-        {
-          "name": "前田大然",
-          "team_id": 57
-        }
-      ]
-    },
-    {
-      "fixture_id": "y7mfUS0UlnVrFYFtOdg26",
-      "kickoff_utc": "2026-12-12T15:00:00.000Z",
-      "venue": "Anfield",
-      "league_name": "プレミアリーグ",
-      "country_code": "eng",
-      "country_ja": "イングランド",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "c8h9bw1l82s06h77xxrelzhur",
-      "home_team": "リヴァプール",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/tmZv8dlClMWNkgWchYra-.png",
-      "home_score": 0,
-      "away_team_id": "48gk2hpqtsl6p9sx9kjhaydq4",
-      "away_team": "リーズ",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/yI1Vf-yN82FyzdH-c_QyJ.png",
-      "away_score": 0,
-      "jp_players": [
-        {
-          "name": "遠藤航",
-          "team_id": 40
-        },
-        {
-          "name": "田中碧",
-          "team_id": 63
-        }
-      ]
-    },
-    {
-      "fixture_id": "jzV3llm8WQd82Mc-97sBH",
-      "kickoff_utc": "2026-12-12T15:00:00.000Z",
-      "venue": "Tannadice Park",
-      "league_name": "スコティッシュ・プレミアシップ",
-      "country_code": "sco",
-      "country_ja": "スコットランド",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "4qdzzur2cuuridyb0jso8mksi",
-      "home_team": "ダンディー・ユナイテッド",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/IGk06GRMhofKUWLFuUdB7.png",
-      "home_score": 0,
-      "away_team_id": "muo4d1nfi1vgyvz5n07tjmoo",
-      "away_team": "セント・ミレン",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/tzKuUh_YepJ2HlTj5ITzP.png",
-      "away_score": 2,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "LYNJD-dBJY8kbNzjr_xHh",
-      "kickoff_utc": "2026-12-12T15:00:00.000Z",
-      "venue": "Falkirk Stadium",
-      "league_name": "スコティッシュ・プレミアシップ",
-      "country_code": "sco",
-      "country_ja": "スコットランド",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "1pq8av8ecx28pshgtpkdj36nt",
-      "home_team": "フォルカーク",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/dWvabeOP_Qcu_LkOrUEFT.png",
-      "home_score": 0,
-      "away_team_id": "841zp0njrq63yv4fvw6lgf60q",
-      "away_team": "アバディーン",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/2xXvVoZ8A1tBWAYTe5jam.png",
-      "away_score": 0,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "4himEaQ66SocF79j3pJgi",
-      "kickoff_utc": "2026-12-12T15:00:00.000Z",
-      "venue": "The BBSP Stadium, Rugby Park",
-      "league_name": "スコティッシュ・プレミアシップ",
-      "country_code": "sco",
-      "country_ja": "スコットランド",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "enzoyc121va61wtmjf4cm7p3d",
-      "home_team": "キルマーノック",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/ZzDbnbZF6gZo7oIf10f76.png",
-      "home_score": 3,
-      "away_team_id": "g7em7tpuicehjy3wmsbimsee",
-      "away_team": "ダンディーFC",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/g7em7tpuicehjy3wmsbimsee.png",
-      "away_score": 1,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "8svCUBeO58ajWy9iMytwC",
-      "kickoff_utc": "2026-12-12T15:00:00.000Z",
-      "venue": "Ewood Park",
-      "league_name": "EFLチャンピオンシップ",
-      "country_code": "eng",
-      "country_ja": "イングランド",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "ep3im6aygoatju4u3ws8v3mog",
-      "home_team": "ブラックバーン・ローヴァーズ",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/sy4XJnXzOVBxyLLGWZbzu.png",
-      "home_score": 0,
-      "away_team_id": "3ptd7zlc5isrongig0wij2id4",
-      "away_team": "ダービー・カウンティ",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/sNwPOrBM1zooGa-en8nZa.png",
-      "away_score": 1,
-      "jp_players": [
-        {
-          "name": "森下龍矢",
-          "team_id": 67
-        },
-        {
-          "name": "大橋祐紀",
-          "team_id": 67
-        }
-      ]
-    },
-    {
-      "fixture_id": "XgqyOZFHcFo0KK0UHjH7j",
-      "kickoff_utc": "2026-12-12T15:00:00.000Z",
-      "venue": "Cardiff City Stadium",
-      "league_name": "EFLチャンピオンシップ",
-      "country_code": "eng",
-      "country_ja": "イングランド",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "3ash57c0q2tgok6gvzbsta93",
-      "home_team": "カーディフ・シティ",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/umd_nxcLKjcMu4r_wzEwa.png",
-      "home_score": 4,
-      "away_team_id": "d5ydtvt96bv7fq04yqm2w2632",
-      "away_team": "サウサンプトン",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/d5ydtvt96bv7fq04yqm2w2632.png",
-      "away_score": 1,
-      "jp_players": [
-        {
-          "name": "松木玖生",
-          "team_id": 41
-        }
-      ]
-    },
-    {
-      "fixture_id": "mbRBqHbDivY9c1Y-xHbhk",
-      "kickoff_utc": "2026-12-12T15:00:00.000Z",
-      "venue": "The Valley, Charlton",
-      "league_name": "EFLチャンピオンシップ",
-      "country_code": "eng",
-      "country_ja": "イングランド",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "2ezfenuwk3y65p8jdbj55xqt0",
-      "home_team": "チャールトン",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/2ezfenuwk3y65p8jdbj55xqt0.png",
-      "home_score": 1,
-      "away_team_id": "410jti6axb01yhvbc0axsp8li",
-      "away_team": "スウォンジー・シティ",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/8m_tKsa-I5Xecw0ELCJio.png",
-      "away_score": 1,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "HlmwtBbE_NcWFacGe7LIU",
-      "kickoff_utc": "2026-12-12T15:00:00.000Z",
-      "venue": "Fratton Park",
-      "league_name": "EFLチャンピオンシップ",
-      "country_code": "eng",
-      "country_ja": "イングランド",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "80jtkz2echk6yyyb9e2595cxr",
-      "home_team": "ポーツマス",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/lLP7mx6Y24aptFGyXblZ9.png",
-      "home_score": 0,
-      "away_team_id": "8kreqtde5jdktcib0kg7dknac",
-      "away_team": "バーミンガム・シティ",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/oxgNbLsfDJjsdCsBkG3mt.png",
-      "away_score": 1,
-      "jp_players": [
-        {
-          "name": "古橋亨梧",
-          "team_id": 54
-        },
-        {
-          "name": "藤本寛也",
-          "team_id": 54
-        },
-        {
-          "name": "岩田智輝",
-          "team_id": 54
-        }
-      ]
-    },
-    {
-      "fixture_id": "s6w__4O10Nh5eHYSn5Qom",
-      "kickoff_utc": "2026-12-12T15:00:00.000Z",
-      "venue": "Bramall Lane",
-      "league_name": "EFLチャンピオンシップ",
-      "country_code": "eng",
-      "country_ja": "イングランド",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "bws31egwjda253q9lvykgnivo",
-      "home_team": "シェフィールド・ユナイテッド",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/k8IBtXe80N9TT03oIbd3s.png",
-      "home_score": 3,
-      "away_team_id": "64bxxwu2mv2qqlv0monbkj1om",
-      "away_team": "バーンリー",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/64bxxwu2mv2qqlv0monbkj1om.png",
-      "away_score": 0,
-      "jp_players": [
-        {
-          "name": "旗手怜央",
-          "team_id": 44
-        }
-      ]
-    },
-    {
-      "fixture_id": "8sF6UIGppRegzb8ji3qFX",
-      "kickoff_utc": "2026-12-12T15:00:00.000Z",
-      "venue": "London Stadium",
-      "league_name": "EFLチャンピオンシップ",
-      "country_code": "eng",
-      "country_ja": "イングランド",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "4txjdaqveermfryvbfrr4taf7",
-      "home_team": "ウェストハム",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/6LOxcG75xx70FLdFFw4g_.png",
-      "home_score": 2,
-      "away_team_id": "c5485h5qulh4l0k0py5b9xug1",
-      "away_team": "ブリストル・シティ",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/lN4HRLL-0t8lAhwQ8brTL.png",
-      "away_score": 0,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "g47keP9OKCHKs5TvkWubo",
-      "kickoff_utc": "2026-12-12T15:00:00.000Z",
-      "venue": "Molineux Stadium",
-      "league_name": "EFLチャンピオンシップ",
-      "country_code": "eng",
-      "country_ja": "イングランド",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "b9si1jn1lfxfund69e9ogcu2n",
-      "home_team": "ウォルヴァーハンプトン",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/srO_TaMkRk5zT3FflsbRO.png",
-      "home_score": 1,
-      "away_team_id": "40d2qd8lr1tgsvmg5l1fzaf4o",
-      "away_team": "ミルウォール",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/nt2jzvnaHIqr2SlqiaCHW.png",
-      "away_score": 1,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "yML5eB4pApndNnunHGce0",
-      "kickoff_utc": "2026-12-12T15:00:00.000Z",
-      "venue": "Guldensporenstadion",
-      "league_name": "ベルギー・プロリーグ",
-      "country_code": "bel",
-      "country_ja": "ベルギー",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "1uk609mhtsfhokhaewjapb26",
-      "home_team": "コルトレイク",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/QVqDTwwFNbRcS6BHnlSmh.png",
-      "home_score": 1,
-      "away_team_id": "30lkpynopz5r9obxg9f6glpqc",
-      "away_team": "ロンメル",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/oj45Zo9ahrabjpOSu5dQ7.png",
-      "away_score": 1,
-      "jp_players": [
-        {
-          "name": "倍井謙",
-          "team_id": 734
-        }
-      ]
-    },
-    {
-      "fixture_id": "RfXUkT0WoRHDmXquiNjgM",
-      "kickoff_utc": "2026-12-12T15:00:00.000Z",
-      "venue": null,
-      "league_name": "チャレンジャー・プロ・リーグ",
-      "country_code": "",
-      "country_ja": "ベルギー",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "jb4xejoxjfk5a0a50bo8hvst",
-      "home_team": "セラン",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/823bp2pTtX5SQ3AzMOTHc.png",
-      "home_score": 1,
-      "away_team_id": "cyrrlv6l1onld5x247w1q1jlr",
-      "away_team": "ベールスホット",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/q0YafJzPsUpp6GkXAsXgK.png",
-      "away_score": 2,
-      "jp_players": [
-        {
-          "name": "永長鷹虎",
-          "team_id": 263
-        },
-        {
-          "name": "ポープ・ウィリアム",
-          "team_id": 263
-        },
-        {
-          "name": "原口元気",
-          "team_id": 263
-        }
-      ]
-    },
-    {
-      "fixture_id": "9tz4d6VHNF-VNPo5IgKzm",
-      "kickoff_utc": "2026-12-12T15:15:00.000Z",
-      "venue": "Estadio de la Ceramica",
-      "league_name": "ラ・リーガ",
-      "country_code": "esp",
-      "country_ja": "スペイン",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "74mcjsm72vr3l9pw2i4qfjchj",
-      "home_team": "ビジャレアル",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/EEVuGRx_0NaHqnD-c1hR9.png",
-      "home_score": 2,
-      "away_team_id": "3budh3j9xivsid3ptm8ptpy4k",
-      "away_team": "ラージョ・バジェカーノ",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/Y17w59v0digx8uaat_jGC.png",
-      "away_score": 0,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "YIrsfB9PgZCfEYuT0JO4w",
-      "kickoff_utc": "2026-12-12T15:30:00.000Z",
-      "venue": "Stadion Galgenwaard",
-      "league_name": "エールディヴィジ",
-      "country_code": "ned",
-      "country_ja": "オランダ",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "ccpscwdcm65czscrun048ecn5",
-      "home_team": "ユトレヒト",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/M33R3tJkTwnyjHWnOBGd4.png",
-      "home_score": 1,
-      "away_team_id": "3ebril33e08ddzob4bhq8awsr",
-      "away_team": "フォルトゥナ・シッタート",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/cpgr753AvOqi9thO_kuUm.png",
-      "away_score": 0,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "720YrsMZWlc3JOnIYTM4E",
-      "kickoff_utc": "2026-12-12T16:00:00.000Z",
-      "venue": "Recep Tayyip Erdogan Stadi",
-      "league_name": "スュペル・リグ",
-      "country_code": "tur",
-      "country_ja": "トルコ",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "bmgtxgipsznlb1j20zwjti3xh",
-      "home_team": "エユプスポル",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/bmgtxgipsznlb1j20zwjti3xh.png",
-      "home_score": 0,
-      "away_team_id": "esa748l653sss1wurz5ps3228",
-      "away_team": "ガラタサライ",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/7cvSO5EccgXkUdaS05PnI.png",
-      "away_score": 4,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "Vj2SvjyU3zuMAQ_FEPSRa",
-      "kickoff_utc": "2026-12-12T16:15:00.000Z",
-      "venue": "Parc des Princes",
-      "league_name": "リーグ・アン",
-      "country_code": "fra",
-      "country_ja": "フランス",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "2b3mar72yy8d6uvat1ka6tn3r",
-      "home_team": "パリ・サンジェルマン",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/KeqIWUolCo2x1-vmVjwKz.png",
-      "home_score": 2,
-      "away_team_id": "8v00fx2zwhiwm05tqqkt122p5",
-      "away_team": "パリFC",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/eOaCeAkCSuoJU5WrJoh1a.png",
-      "away_score": 0,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "nAveGgyEyaZw70O0Sz9eK",
-      "kickoff_utc": "2026-12-12T17:00:00.000Z",
-      "venue": "Stadio Ettore Giardiniero - Via del Mare",
-      "league_name": "セリエA",
-      "country_code": "ita",
-      "country_ja": "イタリア",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "bi1fxjrncd0ram0oi7ja1jyuo",
-      "home_team": "レッチェ",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/4Qu9sJgdqKd50Z3WfhsIM.png",
-      "home_score": 0,
-      "away_team_id": "6tuibxq39fdryu8ou06wcm0q3",
-      "away_team": "サッスオーロ",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/QOLusWq71yYXQq3B528UW.png",
-      "away_score": 1,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "JKwvqsI4NJnVQeNYVpOy-",
-      "kickoff_utc": "2026-12-12T17:15:00.000Z",
-      "venue": "Easi Arena",
-      "league_name": "ベルギー・プロリーグ",
-      "country_code": "bel",
-      "country_ja": "ベルギー",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "75b9wl3zixoytzcmvwavlp46i",
-      "home_team": "ラ・ルヴィエール",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/lQTkuSqRIpbXU0pp8WYJP.png",
-      "home_score": 2,
-      "away_team_id": "7zibyotq1x1hq6pmgibhr0e6s",
-      "away_team": "アントワープ",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/fVhnEKVa7YPQsTWzGVyJP.png",
-      "away_score": 2,
-      "jp_players": [
-        {
-          "name": "安藤晃希",
-          "team_id": 740
-        },
-        {
-          "name": "野澤大志ブランドン",
-          "team_id": 740
-        },
-        {
-          "name": "綱島悠斗",
-          "team_id": 740
-        }
-      ]
-    },
-    {
-      "fixture_id": "opYjkA26PR_FR-uGryL7c",
-      "kickoff_utc": "2026-12-12T17:30:00.000Z",
-      "venue": "Etihad Stadium",
-      "league_name": "プレミアリーグ",
-      "country_code": "eng",
-      "country_ja": "イングランド",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "a3nyxabgsqlnqfkeg41m6tnpp",
-      "home_team": "マンチェスター・シティ",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/xnuod9agz6j1RYdDVUCrn.png",
-      "home_score": 3,
-      "away_team_id": "9q0arba2kbnywth8bkxlhgmdr",
-      "away_team": "チェルシー",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/SjdczUGF4_BRwRXxhI65A.png",
-      "away_score": 3,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "jhAMI-7uXZEOcysaTzVeu",
-      "kickoff_utc": "2026-12-12T17:30:00.000Z",
-      "venue": "Estadio La Rosaleda",
-      "league_name": "ラ・リーガ",
-      "country_code": "esp",
-      "country_ja": "スペイン",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "7012hpp3p5vg4fzyn3h0yvf09",
-      "home_team": "マラガ",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/lkZA6MH_aTdKt_YKRPRu9.png",
-      "home_score": 0,
-      "away_team_id": "agh9ifb2mw3ivjusgedj7c3fe",
-      "away_team": "バルセロナ",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/L0l02f1V930n1JQzR5Fnt.png",
-      "away_score": 6,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "NwePB6fkm4dlIa0gBmfUu",
-      "kickoff_utc": "2026-12-12T17:30:00.000Z",
-      "venue": "Ista-Borussia-Park",
-      "league_name": "ブンデスリーガ",
-      "country_code": "ger",
-      "country_ja": "ドイツ",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "go76xxm0xyfgqt1h6tcrtimm",
-      "home_team": "ボルシアMG",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/lTE0r30Oa9jx_odSoLIAB.png",
-      "home_score": 2,
-      "away_team_id": "c5hderjlkcoaze51e5wgvptk",
-      "away_team": "フランクフルト",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/VXT44RqEExp4MjJms4Bhw.png",
-      "away_score": 2,
-      "jp_players": [
-        {
-          "name": "板倉滉",
-          "team_id": 163
-        },
-        {
-          "name": "町野修斗",
-          "team_id": 163
-        },
-        {
-          "name": "宇野禅斗",
-          "team_id": 163
-        },
-        {
-          "name": "橋岡大樹",
-          "team_id": 163
-        },
-        {
-          "name": "堂安律",
-          "team_id": 169
-        },
-        {
-          "name": "小杉啓太",
-          "team_id": 169
-        },
-        {
-          "name": "神代慶人",
-          "team_id": 169
-        }
-      ]
-    },
-    {
-      "fixture_id": "Vbmt15ete3mPOzInrDNJa",
-      "kickoff_utc": "2026-12-12T17:45:00.000Z",
-      "venue": "Abe Lenstra Stadion",
-      "league_name": "エールディヴィジ",
-      "country_code": "ned",
-      "country_ja": "オランダ",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "4vd2t5schmvvufrfib7f2vjdf",
-      "home_team": "ヘーレンフェーン",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/P7BtTnIjHhCRKZQXcrwQ6.png",
-      "home_score": 3,
-      "away_team_id": "b79uipsy57y1jqpy07h4i5ovk",
-      "away_team": "ゴー・アヘッド・イーグルス",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/LnITuYInhUbc_dyt5Jqzl.png",
-      "away_score": 0,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "M_6r9lVSvFjgHOiT_CfZw",
-      "kickoff_utc": "2026-12-12T19:00:00.000Z",
-      "venue": null,
-      "league_name": "チャレンジャー・プロ・リーグ",
-      "country_code": "",
-      "country_ja": "ベルギー",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "bPeZbrlNq4gIzVUQ-5cPV",
-      "home_team": "フラン・ボラン",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/default.png",
-      "home_score": 0,
-      "away_team_id": "cz6529flu1ynqzvmcwzu7ziyn",
-      "away_team": "パトロ・アイスデン・マースメヘレン",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/cz6529flu1ynqzvmcwzu7ziyn.png",
-      "away_score": 1,
-      "jp_players": [
-        {
-          "name": "高岡伶颯",
-          "team_id": 6222
-        },
-        {
-          "name": "笠柳翼",
-          "team_id": 6222
-        }
-      ]
-    },
-    {
-      "fixture_id": "nU2-uBeWeU5bF4SI_D-AT",
-      "kickoff_utc": "2026-12-12T19:45:00.000Z",
-      "venue": "Stadio G. Sinigaglia",
-      "league_name": "セリエA",
-      "country_code": "ita",
-      "country_ja": "イタリア",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "6uzfw7ahyxg4wrrfxo5u7qt0n",
-      "home_team": "コモ",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/f7TMYkiNrF62j6qcIdGKQ.png",
-      "home_score": 2,
-      "away_team_id": "ej5er0oyngdw138yuumwqbyqt",
-      "away_team": "ボローニャ",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/yLB0IEs1TNG4u6jPxgrCa.png",
-      "away_score": 1,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "REPLH7lIfNkIuS_36IQ_f",
-      "kickoff_utc": "2026-12-12T19:45:00.000Z",
-      "venue": "Stade Raymond Kopa",
-      "league_name": "リーグ・アン",
-      "country_code": "fra",
-      "country_ja": "フランス",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "75qj99fhg5c0ztj2tva5u4uii",
-      "home_team": "アンジェ",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/l-LzqH73FxzAbsTbvo9m4.png",
-      "home_score": 1,
-      "away_team_id": "71ajatxnuhc5cnm3xvgdky49w",
-      "away_team": "ストラスブール",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/o9qPa1fP6gqJiPJJATrUN.png",
-      "away_score": 0,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "sKU8wShI_8BsxfL-F3__D",
-      "kickoff_utc": "2026-12-12T19:45:00.000Z",
-      "venue": "Stade Francis le Ble",
-      "league_name": "リーグ・アン",
-      "country_code": "fra",
-      "country_ja": "フランス",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "3adj8hkws0z1al232bg2h6tk0",
-      "home_team": "ブレスト",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/X9TaqEm9cUVZ_FLzOAhGS.png",
-      "home_score": 0,
-      "away_team_id": "3unkqo2g6ag99gd5ynz1j7vse",
-      "away_team": "トロワ",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/jUvdzgaEIHXFJirixbKSE.png",
-      "away_score": 1,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "KHvT6RRvJDa5E1M8BdZEk",
-      "kickoff_utc": "2026-12-12T19:45:00.000Z",
-      "venue": "Stade Oceane",
-      "league_name": "リーグ・アン",
-      "country_code": "fra",
-      "country_ja": "フランス",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "23pqcgxu1tip265hbe01kszbt",
-      "home_team": "ル・アーヴル",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/a67G5vS89oz5KUrHZPEgv.png",
-      "home_score": 2,
-      "away_team_id": "bj8hrmj01r3zit0x8r6qm2eu2",
-      "away_team": "ル・マン",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/3pCp5hWHXH-2pxtIfp08X.png",
-      "away_score": 0,
-      "jp_players": [
-        {
-          "name": "水多海斗",
-          "team_id": 111
-        },
-        {
-          "name": "中村草太",
-          "team_id": 111
-        },
-        {
-          "name": "瀬古歩夢",
-          "team_id": 111
-        }
-      ]
-    },
-    {
-      "fixture_id": "zqCKbnnW3sbPrV-JmsFBr",
-      "kickoff_utc": "2026-12-12T19:45:00.000Z",
-      "venue": "Allianz Riviera",
-      "league_name": "リーグ・アン",
-      "country_code": "fra",
-      "country_ja": "フランス",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "bx0cdmzr2gwr70ez72dorx82p",
-      "home_team": "ニース",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/4tvvqwPijwZpjHE4vk7dP.png",
-      "home_score": 1,
-      "away_team_id": "3xedluek08t2ka7oypwuullcn",
-      "away_team": "RCランス",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/NXwXXUivd9u0v0Fdip92B.png",
-      "away_score": 2,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "gG-592qd6bFY3Ba8CvmeI",
-      "kickoff_utc": "2026-12-12T19:45:00.000Z",
-      "venue": "Freethiel Stadion",
-      "league_name": "ベルギー・プロリーグ",
-      "country_code": "bel",
-      "country_ja": "ベルギー",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "B-QUVcw3h0yPay9n6GeDq",
-      "home_team": "ベフェレン",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/vhg_o9qOuwmJKxAzWBzUo.png",
-      "home_score": 3,
-      "away_team_id": "3ix9om1svhd6obl0mbk1otgop",
-      "away_team": "サークル・ブルッヘ",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/r-MSRxSO9W8LeAcMsfmMU.png",
-      "away_score": 0,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "lk8zWFjf68t09f4sEXX8I",
-      "kickoff_utc": "2026-12-12T19:45:00.000Z",
-      "venue": "Elindus Arena",
-      "league_name": "ベルギー・プロリーグ",
-      "country_code": "bel",
-      "country_ja": "ベルギー",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "by6ot96a7bsewhbqd13cwizv8",
-      "home_team": "ズルテ・ワレヘム",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/kNRnbcyXFi0YP1gY-1hrF.png",
-      "home_score": 4,
-      "away_team_id": "5z1b7fuvpqe6vnigvopomvecu",
-      "away_team": "スタンダール・リエージュ",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/zL4Bthtsi-5EAUbA0zvbG.png",
-      "away_score": 2,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "Oz0t50Pm964DNIQZ68tEJ",
-      "kickoff_utc": "2026-12-12T20:00:00.000Z",
-      "venue": "Estadio de La Cartuja",
-      "league_name": "ラ・リーガ",
-      "country_code": "esp",
-      "country_ja": "スペイン",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "ah8dala7suqqkj04n2l8xz4zd",
-      "home_team": "ベティス",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/2T5f6J0B-Nq2CDo_UnOPA.png",
-      "home_score": 1,
-      "away_team_id": "bzkwzatvwahmbzok1ymm5vqa1",
-      "away_team": "ラシン・サンタンデール",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/KuYXiRPW_syT8hY4H68f1.png",
-      "away_score": 1,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "1k4pjdtFupPGyGvi9Bpnk",
-      "kickoff_utc": "2026-12-12T20:00:00.000Z",
-      "venue": "MAC3PARK Stadion",
-      "league_name": "エールディヴィジ",
-      "country_code": "ned",
-      "country_ja": "オランダ",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "2uuh2bir8ktof0uxfo06lb4ox",
-      "home_team": "ズヴォレ",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/sZ_DDKLLXtDXsz3LOBf2H.png",
-      "home_score": 0,
-      "away_team_id": "dqk062lu0vm8epvytbm6r4mmf",
-      "away_team": "エクセルシオール",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/1-ekjwf7IGjJiBfn_C4dU.png",
-      "away_score": 2,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "9BXlafyEehykl8Mk64Sw1",
-      "kickoff_utc": "2026-12-12T20:00:00.000Z",
-      "venue": "Estadio de Gran Canaria",
-      "league_name": "セグンダ・ディビシオン",
-      "country_code": "",
-      "country_ja": "スペイン",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "1ae3awgwm3i1jds5tfct5441j",
-      "home_team": "ラス・パルマス",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/ZTBgC4AxJC7L7vwYWMNXX.png",
-      "home_score": 1,
-      "away_team_id": "i85x3f73lk05edbyia73nybx",
-      "away_team": "セルタB",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/i85x3f73lk05edbyia73nybx.png",
-      "away_score": 1,
-      "jp_players": [
-        {
-          "name": "宮代大聖",
-          "team_id": 534
-        }
-      ]
-    },
-    {
-      "fixture_id": "RpHvZ5UXNkvz1L9kpDskb",
-      "kickoff_utc": "2026-12-12T23:30:00.000Z",
-      "venue": "Gillette Stadium",
-      "league_name": "MLS",
-      "country_code": "usa",
-      "country_ja": "アメリカ",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "3ko4vrn7aouqpdr21sv4ipcvj",
-      "home_team": "ニューイングランド・レボリューション",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/NMWEnwYI4wacCXYgImsE0.png",
-      "home_score": 2,
-      "away_team_id": "dqq34048nqex146r77i5l8twq",
-      "away_team": "シャーロットFC",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/dqq34048nqex146r77i5l8twq.png",
-      "away_score": 0,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "pADq1Rnxd6pkUfCxTdZGe",
-      "kickoff_utc": "2026-12-13T02:00:00.000Z",
-      "venue": "BC Place",
-      "league_name": "MLS",
-      "country_code": "can",
-      "country_ja": "カナダ",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "cdmq2tqfwo5td2ztv1s62bqlf",
-      "home_team": "バンクーバー・ホワイトキャップス",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/Wailo3sq4lEaTbKdnWmPr.png",
-      "home_score": 2,
-      "away_team_id": "7rh4h3y77fl3s7rdqp61si49g",
-      "away_team": "セントルイス・シティSC",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/GmNRaWJ8PW79iyBi2dtLf.png",
-      "away_score": 0,
-      "jp_players": [
-        {
-          "name": "高丘陽平",
-          "team_id": 1603
-        }
-      ]
-    },
-    {
-      "fixture_id": "vgFpJq5o-PK3INHSJYhHU",
-      "kickoff_utc": "2026-12-13T04:00:00.000Z",
-      "venue": "Nissan Stadium",
-      "league_name": "J1リーグ",
-      "country_code": "jpn",
-      "country_ja": "日本",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "2cwez3hk2i75ope3qyu54cqh1",
-      "home_team": "横浜F・マリノス",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/uWxfDLh_sHfTndAczKVYb.png",
-      "home_score": 1,
-      "away_team_id": "8o5yuhx32ra276o71dmwizq2d",
-      "away_team": "V・ファーレン長崎",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/kGRNMWJaWcHDHgE2NVb69.png",
-      "away_score": 0,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "fFSkn9ExyrYHO152gg6iv",
-      "kickoff_utc": "2026-12-13T04:00:00.000Z",
-      "venue": null,
-      "league_name": "J2リーグ",
-      "country_code": "jpn",
-      "country_ja": "日本",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "1nm96lsa5dm33vbu2jy56i9fk",
-      "home_team": "モンテディオ山形",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/YlVZqpV5aF7pskmbXBO69.png",
-      "home_score": 0,
-      "away_team_id": "f0sc3k6yd87tr2mad8isxh34s",
-      "away_team": "ヴァンラーレ八戸",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/default.png",
-      "away_score": 1,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "7JOkgcfxBAfIUd2SUKxh9",
-      "kickoff_utc": "2026-12-13T04:00:00.000Z",
-      "venue": null,
-      "league_name": "J3リーグ",
-      "country_code": "jpn",
-      "country_ja": "日本",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "11jr1481luf8k5nogcvfabv8q",
-      "home_team": "ロアッソ熊本",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/2hPcPhjWTXg9fXGhgphw7.png",
-      "home_score": 2,
-      "away_team_id": "6eafkwa8gyra2lmnn1855986d",
-      "away_team": "ツエーゲン金沢",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/SILp58xKdWY16gUChKAFP.png",
-      "away_score": 0,
-      "jp_players": []
-    },
     {
       "fixture_id": "wLHNVPtAM5K3e-vywr5cK",
       "kickoff_utc": "2026-12-13T05:00:00.000Z",
@@ -8443,6 +7286,30 @@
       ]
     },
     {
+      "fixture_id": "J23dHzd7PobVGiEH7U4Yy",
+      "kickoff_utc": "2026-12-19T19:30:00.000Z",
+      "venue": "Vonovia Ruhrstadion",
+      "league_name": "2. ブンデスリーガ",
+      "country_code": "",
+      "country_ja": "ドイツ",
+      "round": null,
+      "status": "RESULT",
+      "home_team_id": "eq1oq6y61xnzq88zu0cnw131z",
+      "home_team": "ボーフム",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/i_tjaa03pWprsHSG8VcXR.png",
+      "home_score": 2,
+      "away_team_id": "7tsc39uwtnq238hrx6d9zi3xy",
+      "away_team": "マクデブルク",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/prva_zd6mqOhE19OzFjk7.png",
+      "away_score": 3,
+      "jp_players": [
+        {
+          "name": "三好康児",
+          "team_id": 176
+        }
+      ]
+    },
+    {
       "fixture_id": "mWFGhjLlOFuNgN9thZGFU",
       "kickoff_utc": "2026-12-19T19:30:00.000Z",
       "venue": "St. Jakob Park",
@@ -8463,6 +7330,151 @@
         {
           "name": "常本佳吾",
           "team_id": 551
+        }
+      ]
+    },
+    {
+      "fixture_id": "7isVQtxHnLnpibMZL8naW",
+      "kickoff_utc": "2026-12-19T19:45:00.000Z",
+      "venue": "Stadio Olimpico, Rome",
+      "league_name": "セリエA",
+      "country_code": "ita",
+      "country_ja": "イタリア",
+      "round": null,
+      "status": "RESULT",
+      "home_team_id": "2tk2l9sgktwc9jhzqdd4mpdtb",
+      "home_team": "ローマ",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/bsYBFL6WbKbbTW7Up7Acd.png",
+      "home_score": 0,
+      "away_team_id": "bqbbqm98ud8obe45ds9ohgyrd",
+      "away_team": "ユヴェントス",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/jKrWLn2goLTV-uYPVDrvL.png",
+      "away_score": 3,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "-t4QPVW3omWROv4JYqNO4",
+      "kickoff_utc": "2026-12-19T19:45:00.000Z",
+      "venue": "Soevereinstadion",
+      "league_name": "ベルギー・プロリーグ",
+      "country_code": "bel",
+      "country_ja": "ベルギー",
+      "round": null,
+      "status": "RESULT",
+      "home_team_id": "30lkpynopz5r9obxg9f6glpqc",
+      "home_team": "ロンメル",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/oj45Zo9ahrabjpOSu5dQ7.png",
+      "home_score": 3,
+      "away_team_id": "75b9wl3zixoytzcmvwavlp46i",
+      "away_team": "ラ・ルヴィエール",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/lQTkuSqRIpbXU0pp8WYJP.png",
+      "away_score": 3,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "fZ5nmCGgoTFaz9lWy5qRU",
+      "kickoff_utc": "2026-12-19T19:45:00.000Z",
+      "venue": "Stade du Pays de Charleroi",
+      "league_name": "ベルギー・プロリーグ",
+      "country_code": "bel",
+      "country_ja": "ベルギー",
+      "round": null,
+      "status": "RESULT",
+      "home_team_id": "920raeoumft3q2wmvc296uceo",
+      "home_team": "シャルルロワ",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/920raeoumft3q2wmvc296uceo.png",
+      "home_score": 2,
+      "away_team_id": "89xivtxk59uzvhdsd6miao6tm",
+      "away_team": "ゲンク",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/TCTywfM_sDlCVIB5n9TfL.png",
+      "away_score": 3,
+      "jp_players": [
+        {
+          "name": "名和田我空",
+          "team_id": 736
+        },
+        {
+          "name": "伊東純也",
+          "team_id": 742
+        },
+        {
+          "name": "吉永夢希",
+          "team_id": 742
+        },
+        {
+          "name": "横山歩夢",
+          "team_id": 742
+        }
+      ]
+    },
+    {
+      "fixture_id": "hBXL5twnI46gRhCXgt1uu",
+      "kickoff_utc": "2026-12-19T20:00:00.000Z",
+      "venue": "Spotify Camp Nou",
+      "league_name": "ラ・リーガ",
+      "country_code": "esp",
+      "country_ja": "スペイン",
+      "round": null,
+      "status": "RESULT",
+      "home_team_id": "agh9ifb2mw3ivjusgedj7c3fe",
+      "home_team": "バルセロナ",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/L0l02f1V930n1JQzR5Fnt.png",
+      "home_score": 3,
+      "away_team_id": "63f5h8t5e9qm1fqmvfkb23ghh",
+      "away_team": "レアル・ソシエダ",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/kchP1ZTuLSafPtEIbgG1j.png",
+      "away_score": 0,
+      "jp_players": [
+        {
+          "name": "久保建英",
+          "team_id": 548
+        },
+        {
+          "name": "喜多壱也",
+          "team_id": 548
+        }
+      ]
+    },
+    {
+      "fixture_id": "Ob6i7KSSYIVBn70J36HuK",
+      "kickoff_utc": "2026-12-19T20:00:00.000Z",
+      "venue": "Stadion Galgenwaard",
+      "league_name": "エールディヴィジ",
+      "country_code": "ned",
+      "country_ja": "オランダ",
+      "round": null,
+      "status": "RESULT",
+      "home_team_id": "ccpscwdcm65czscrun048ecn5",
+      "home_team": "ユトレヒト",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/M33R3tJkTwnyjHWnOBGd4.png",
+      "home_score": 0,
+      "away_team_id": "4vd2t5schmvvufrfib7f2vjdf",
+      "away_team": "ヘーレンフェーン",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/P7BtTnIjHhCRKZQXcrwQ6.png",
+      "away_score": 0,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "x8mkzVZJw1JxYQuCVUdri",
+      "kickoff_utc": "2026-12-19T20:30:00.000Z",
+      "venue": "Municipal de Arouca",
+      "league_name": "プリメイラ・リーガ",
+      "country_code": "",
+      "country_ja": "ポルトガル",
+      "round": null,
+      "status": "RESULT",
+      "home_team_id": "dich5v7sw466smbqap0d9rbyj",
+      "home_team": "アロウカ",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/mrffyeyzLA8UGck9pymVN.png",
+      "home_score": 1,
+      "away_team_id": "ewsf6evtguu9j7k6js4tlgl89",
+      "away_team": "カーザ・ピア",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/d4Lzu3Yd5i-ebkjkFv88I.png",
+      "away_score": 1,
+      "jp_players": [
+        {
+          "name": "福井太智",
+          "team_id": 240
         }
       ]
     },
@@ -9497,6 +8509,651 @@
       "away_team_id": "2cwez3hk2i75ope3qyu54cqh1",
       "away_team": "横浜F・マリノス",
       "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/uWxfDLh_sHfTndAczKVYb.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "aZfBLrDjSTrU1Zpgsf_wT",
+      "kickoff_utc": "2026-12-26T12:30:00.000Z",
+      "venue": "Villa Park",
+      "league_name": "プレミアリーグ",
+      "country_code": "eng",
+      "country_ja": "イングランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "b496gs285it6bheuikox6z9mj",
+      "home_team": "アストン・ヴィラ",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/SF8AxfgUS_KjL5IYozgP8.png",
+      "home_score": null,
+      "away_team_id": "48gk2hpqtsl6p9sx9kjhaydq4",
+      "away_team": "リーズ",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/yI1Vf-yN82FyzdH-c_QyJ.png",
+      "away_score": null,
+      "jp_players": [
+        {
+          "name": "鈴木彩艶",
+          "team_id": 66
+        },
+        {
+          "name": "田中碧",
+          "team_id": 63
+        }
+      ]
+    },
+    {
+      "fixture_id": "K85ky3g6NN-MdvxS3zYVR",
+      "kickoff_utc": "2026-12-26T12:30:00.000Z",
+      "venue": "Toughsheet Community Stadium",
+      "league_name": "EFLチャンピオンシップ",
+      "country_code": "eng",
+      "country_ja": "イングランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "69t8imcdaqlgfbds2p58596my",
+      "home_team": "ボルトン・ワンダラーズ",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/5w2Y74GKs1NpAHtOoPebj.png",
+      "home_score": null,
+      "away_team_id": "64bxxwu2mv2qqlv0monbkj1om",
+      "away_team": "バーンリー",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/64bxxwu2mv2qqlv0monbkj1om.png",
+      "away_score": null,
+      "jp_players": [
+        {
+          "name": "伊藤敦樹",
+          "team_id": 68
+        },
+        {
+          "name": "旗手怜央",
+          "team_id": 44
+        }
+      ]
+    },
+    {
+      "fixture_id": "_bOjpRrkVBHtL5boAJhSF",
+      "kickoff_utc": "2026-12-26T12:30:00.000Z",
+      "venue": "Bramall Lane",
+      "league_name": "EFLチャンピオンシップ",
+      "country_code": "eng",
+      "country_ja": "イングランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "bws31egwjda253q9lvykgnivo",
+      "home_team": "シェフィールド・ユナイテッド",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/k8IBtXe80N9TT03oIbd3s.png",
+      "home_score": null,
+      "away_team_id": "cq0jd5ztepqjjeikk5trb15vr",
+      "away_team": "Middlesbrough",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/XHC1S_3mxCFiYGqAvs_KD.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "7zmsjw1-ESrJrKUkgjIEO",
+      "kickoff_utc": "2026-12-26T12:30:00.000Z",
+      "venue": "Jan Breydel Stadion",
+      "league_name": "ベルギー・プロリーグ",
+      "country_code": "bel",
+      "country_ja": "ベルギー",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "1oyb7oym5nwzny8vxf03szd2h",
+      "home_team": "クラブ・ブルッヘ",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/kE23MWjMXI9t9oQaK4wzZ.png",
+      "home_score": null,
+      "away_team_id": "920raeoumft3q2wmvc296uceo",
+      "away_team": "シャルルロワ",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/920raeoumft3q2wmvc296uceo.png",
+      "away_score": null,
+      "jp_players": [
+        {
+          "name": "名和田我空",
+          "team_id": 736
+        }
+      ]
+    },
+    {
+      "fixture_id": "3AFeSZfuOrC0sGi-rEda-",
+      "kickoff_utc": "2026-12-26T15:00:00.000Z",
+      "venue": "Hill Dickinson Stadium",
+      "league_name": "プレミアリーグ",
+      "country_code": "eng",
+      "country_ja": "イングランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "ehd2iemqmschhj2ec0vayztzz",
+      "home_team": "エヴァートン",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/iIwZqNWWnwOqqxdraiDVy.png",
+      "home_score": null,
+      "away_team_id": "1r3545b2dzan8yqa80gtmcjch",
+      "away_team": "サンダーランド",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/WyST-9zaiCeYLuVi8oX1l.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "vLI4BCGPSwNTtvuqGKsvG",
+      "kickoff_utc": "2026-12-26T15:00:00.000Z",
+      "venue": "Craven Cottage",
+      "league_name": "プレミアリーグ",
+      "country_code": "eng",
+      "country_ja": "イングランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "hzqh7z0mdl3v7gwete66syxp",
+      "home_team": "フラム",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/xpQqGqcOSkutIuwavfaZm.png",
+      "home_score": null,
+      "away_team_id": "e5p0ehyguld7egzhiedpdnc3w",
+      "away_team": "ブライトン",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/x2_sBt8rCIuOh3GPS7TZW.png",
+      "away_score": null,
+      "jp_players": [
+        {
+          "name": "三笘薫",
+          "team_id": 51
+        }
+      ]
+    },
+    {
+      "fixture_id": "V6XPxt6EmjzWI11_qjTcJ",
+      "kickoff_utc": "2026-12-26T15:00:00.000Z",
+      "venue": "Portman Road",
+      "league_name": "プレミアリーグ",
+      "country_code": "eng",
+      "country_ja": "イングランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "8b523ujgl21tbc01me65q0aoh",
+      "home_team": "イプスウィッチ・タウン",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/ZWmsNQhTdI0Wt_JV1ja44.png",
+      "home_score": null,
+      "away_team_id": "7yx5dqhhphyvfisohikodajhv",
+      "away_team": "ブレントフォード",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/7IggGbTnCJdFdqhVmimaV.png",
+      "away_score": null,
+      "jp_players": [
+        {
+          "name": "前田大然",
+          "team_id": 57
+        }
+      ]
+    },
+    {
+      "fixture_id": "jyK9Mvk7auOnbShqE27J4",
+      "kickoff_utc": "2026-12-26T15:00:00.000Z",
+      "venue": "Tottenham Hotspur Stadium",
+      "league_name": "プレミアリーグ",
+      "country_code": "eng",
+      "country_ja": "イングランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "22doj4sgsocqpxw45h607udje",
+      "home_team": "トッテナム",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/aIA0Q9G89RYrJGmzq0bBN.png",
+      "home_score": null,
+      "away_team_id": "1pse9ta7a45pi2w2grjim70ge",
+      "away_team": "ボーンマス",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/Z0RNPcXVBVyhvbiUvDcTr.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "lBgdigTXkvU8BHmemrStO",
+      "kickoff_utc": "2026-12-26T15:00:00.000Z",
+      "venue": "Celtic Park",
+      "league_name": "スコティッシュ・プレミアシップ",
+      "country_code": "sco",
+      "country_ja": "スコットランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "dvnjvad3p09dugr79gktlrtll",
+      "home_team": "セルティック",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/MISlH0ETRCB-mUug5G3HA.png",
+      "home_score": null,
+      "away_team_id": "759fhii7hsnldanli06j5jmf6",
+      "away_team": "マザーウェル",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/d8GEbYyTqMPdzaVCtoAmd.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "mzVWqROSXUTXV6a3QUxDc",
+      "kickoff_utc": "2026-12-26T15:00:00.000Z",
+      "venue": "Scot Foam Stadium at Dens Park",
+      "league_name": "スコティッシュ・プレミアシップ",
+      "country_code": "sco",
+      "country_ja": "スコットランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "g7em7tpuicehjy3wmsbimsee",
+      "home_team": "ダンディーFC",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/g7em7tpuicehjy3wmsbimsee.png",
+      "home_score": null,
+      "away_team_id": "muo4d1nfi1vgyvz5n07tjmoo",
+      "away_team": "セント・ミレン",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/tzKuUh_YepJ2HlTj5ITzP.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "wMxMAq4yH7v3R_DKb_qla",
+      "kickoff_utc": "2026-12-26T15:00:00.000Z",
+      "venue": "Falkirk Stadium",
+      "league_name": "スコティッシュ・プレミアシップ",
+      "country_code": "sco",
+      "country_ja": "スコットランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "1pq8av8ecx28pshgtpkdj36nt",
+      "home_team": "フォルカーク",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/dWvabeOP_Qcu_LkOrUEFT.png",
+      "home_score": null,
+      "away_team_id": "4qdzzur2cuuridyb0jso8mksi",
+      "away_team": "ダンディー・ユナイテッド",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/IGk06GRMhofKUWLFuUdB7.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "XSCLKv13ckTmqSQ_xKeFX",
+      "kickoff_utc": "2026-12-26T15:00:00.000Z",
+      "venue": "McDiarmid Park",
+      "league_name": "スコティッシュ・プレミアシップ",
+      "country_code": "sco",
+      "country_ja": "スコットランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "ez46dadmx0virt38cgeq2n6pf",
+      "home_team": "セントジョンストン",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/EYJvW2k360vYvyhTOXQJA.png",
+      "home_score": null,
+      "away_team_id": "841zp0njrq63yv4fvw6lgf60q",
+      "away_team": "アバディーン",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/2xXvVoZ8A1tBWAYTe5jam.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "m-RlB6CuKYghcpydHd_I-",
+      "kickoff_utc": "2026-12-26T15:00:00.000Z",
+      "venue": "Ewood Park",
+      "league_name": "EFLチャンピオンシップ",
+      "country_code": "eng",
+      "country_ja": "イングランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "ep3im6aygoatju4u3ws8v3mog",
+      "home_team": "ブラックバーン・ローヴァーズ",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/sy4XJnXzOVBxyLLGWZbzu.png",
+      "home_score": null,
+      "away_team_id": "8kreqtde5jdktcib0kg7dknac",
+      "away_team": "バーミンガム・シティ",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/oxgNbLsfDJjsdCsBkG3mt.png",
+      "away_score": null,
+      "jp_players": [
+        {
+          "name": "森下龍矢",
+          "team_id": 67
+        },
+        {
+          "name": "大橋祐紀",
+          "team_id": 67
+        },
+        {
+          "name": "古橋亨梧",
+          "team_id": 54
+        },
+        {
+          "name": "藤本寛也",
+          "team_id": 54
+        },
+        {
+          "name": "岩田智輝",
+          "team_id": 54
+        }
+      ]
+    },
+    {
+      "fixture_id": "IEoGfkri7-uA_xstCNU_g",
+      "kickoff_utc": "2026-12-26T15:00:00.000Z",
+      "venue": "Cardiff City Stadium",
+      "league_name": "EFLチャンピオンシップ",
+      "country_code": "eng",
+      "country_ja": "イングランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "3ash57c0q2tgok6gvzbsta93",
+      "home_team": "カーディフ・シティ",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/umd_nxcLKjcMu4r_wzEwa.png",
+      "home_score": null,
+      "away_team_id": "40d2qd8lr1tgsvmg5l1fzaf4o",
+      "away_team": "ミルウォール",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/nt2jzvnaHIqr2SlqiaCHW.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "ZrDn2FI5MYQB3FYwUc0Oe",
+      "kickoff_utc": "2026-12-26T15:00:00.000Z",
+      "venue": "The Valley, Charlton",
+      "league_name": "EFLチャンピオンシップ",
+      "country_code": "eng",
+      "country_ja": "イングランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "2ezfenuwk3y65p8jdbj55xqt0",
+      "home_team": "チャールトン",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/2ezfenuwk3y65p8jdbj55xqt0.png",
+      "home_score": null,
+      "away_team_id": "d5ydtvt96bv7fq04yqm2w2632",
+      "away_team": "サウサンプトン",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/d5ydtvt96bv7fq04yqm2w2632.png",
+      "away_score": null,
+      "jp_players": [
+        {
+          "name": "松木玖生",
+          "team_id": 41
+        }
+      ]
+    },
+    {
+      "fixture_id": "zb0X5Tp5tZs7yh5StKDqU",
+      "kickoff_utc": "2026-12-26T15:00:00.000Z",
+      "venue": "LNER Stadium",
+      "league_name": "EFLチャンピオンシップ",
+      "country_code": "eng",
+      "country_ja": "イングランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "b3vbyitzi3nrw9ehj1eoko219",
+      "home_team": "リンカーン・シティ",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/2veAuKDaBPY0-glMCA4gd.png",
+      "home_score": null,
+      "away_team_id": "d1lhefp805y0rcbjqkpu4fq0n",
+      "away_team": "ウェスト・ブロムウィッチ",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/WyhgzpLL14lIc_EJIt9nK.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "09AzPZplhzfrBPUUemJzK",
+      "kickoff_utc": "2026-12-26T15:00:00.000Z",
+      "venue": "Fratton Park",
+      "league_name": "EFLチャンピオンシップ",
+      "country_code": "eng",
+      "country_ja": "イングランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "80jtkz2echk6yyyb9e2595cxr",
+      "home_team": "ポーツマス",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/lLP7mx6Y24aptFGyXblZ9.png",
+      "home_score": null,
+      "away_team_id": "4t83rqbdbekinxl5fz2ygsyta",
+      "away_team": "ワトフォード",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/2o4rheiRHWteHhk1pPQyj.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "gS9yCN9UmfI6jR8coupYY",
+      "kickoff_utc": "2026-12-26T15:00:00.000Z",
+      "venue": "Deepdale",
+      "league_name": "EFLチャンピオンシップ",
+      "country_code": "eng",
+      "country_ja": "イングランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "5kq4izdz28qjaxoa6ujclwghj",
+      "home_team": "プレストン・ノースエンド",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/8PyvE8vSIk0uJBB5TsfaX.png",
+      "home_score": null,
+      "away_team_id": "3ptd7zlc5isrongig0wij2id4",
+      "away_team": "ダービー・カウンティ",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/sNwPOrBM1zooGa-en8nZa.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "vjIgJnriqzI0UWdS3VnpR",
+      "kickoff_utc": "2026-12-26T15:00:00.000Z",
+      "venue": "Loftus Road",
+      "league_name": "EFLチャンピオンシップ",
+      "country_code": "eng",
+      "country_ja": "イングランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "72nmbktwvcj3wizfp37yjf0dp",
+      "home_team": "QPR",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/l4wyRCTRwBUfqLfFEPiRH.png",
+      "home_score": null,
+      "away_team_id": "c5485h5qulh4l0k0py5b9xug1",
+      "away_team": "ブリストル・シティ",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/lN4HRLL-0t8lAhwQ8brTL.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "a417Urqme8Mpx6eRqLRbX",
+      "kickoff_utc": "2026-12-26T15:00:00.000Z",
+      "venue": "Bet365 Stadium",
+      "league_name": "EFLチャンピオンシップ",
+      "country_code": "eng",
+      "country_ja": "イングランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "4qioq44vcv619vnyy2rpovk4e",
+      "home_team": "ストーク・シティ",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/CksSkI0fsXoQXePIweq46.png",
+      "home_score": null,
+      "away_team_id": "206vnsjv8ho5kpf88y0u2gaic",
+      "away_team": "レクサム",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/j4VzErVeOo_o4XxbSxOb3.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "6E8obKOUSARy2Y9dPUbzV",
+      "kickoff_utc": "2026-12-26T15:00:00.000Z",
+      "venue": "London Stadium",
+      "league_name": "EFLチャンピオンシップ",
+      "country_code": "eng",
+      "country_ja": "イングランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "4txjdaqveermfryvbfrr4taf7",
+      "home_team": "ウェストハム",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/6LOxcG75xx70FLdFFw4g_.png",
+      "home_score": null,
+      "away_team_id": "suz80crpy3anixyzccmu6jzp",
+      "away_team": "ノリッジ・シティ",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/zXnBsDJgNbVn5v4MVES67.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "pYoh71r1-xsiDpY35z-_o",
+      "kickoff_utc": "2026-12-26T15:00:00.000Z",
+      "venue": "Molineux Stadium",
+      "league_name": "EFLチャンピオンシップ",
+      "country_code": "eng",
+      "country_ja": "イングランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "b9si1jn1lfxfund69e9ogcu2n",
+      "home_team": "ウォルヴァーハンプトン",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/srO_TaMkRk5zT3FflsbRO.png",
+      "home_score": null,
+      "away_team_id": "410jti6axb01yhvbc0axsp8li",
+      "away_team": "スウォンジー・シティ",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/8m_tKsa-I5Xecw0ELCJio.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "b63QycT_FB_7639PbUhJp",
+      "kickoff_utc": "2026-12-26T15:00:00.000Z",
+      "venue": "Guldensporenstadion",
+      "league_name": "ベルギー・プロリーグ",
+      "country_code": "bel",
+      "country_ja": "ベルギー",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "1uk609mhtsfhokhaewjapb26",
+      "home_team": "コルトレイク",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/QVqDTwwFNbRcS6BHnlSmh.png",
+      "home_score": null,
+      "away_team_id": "3ix9om1svhd6obl0mbk1otgop",
+      "away_team": "サークル・ブルッヘ",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/r-MSRxSO9W8LeAcMsfmMU.png",
+      "away_score": null,
+      "jp_players": [
+        {
+          "name": "倍井謙",
+          "team_id": 734
+        }
+      ]
+    },
+    {
+      "fixture_id": "JEMt_N5MWFYcpx31D5yxh",
+      "kickoff_utc": "2026-12-26T17:15:00.000Z",
+      "venue": "King Power at Den Dreef",
+      "league_name": "ベルギー・プロリーグ",
+      "country_code": "bel",
+      "country_ja": "ベルギー",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "bw9wm8pqfzcchumhiwdt2w15c",
+      "home_team": "ルーヴェン",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/rDpLIpnhZ_RXeLL6uySZ_.png",
+      "home_score": null,
+      "away_team_id": "2nhn3ikl1ciq34w3hcp883d6p",
+      "away_team": "ウェステルロー",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/JWW6fbpWZfg0EyC8J2Vvp.png",
+      "away_score": null,
+      "jp_players": [
+        {
+          "name": "荻原拓也",
+          "team_id": 260
+        },
+        {
+          "name": "山田新",
+          "team_id": 260
+        },
+        {
+          "name": "木村誠二",
+          "team_id": 261
+        },
+        {
+          "name": "齋藤俊輔",
+          "team_id": 261
+        },
+        {
+          "name": "坂本一彩",
+          "team_id": 261
+        }
+      ]
+    },
+    {
+      "fixture_id": "UlgAG3MTE4x2hYn2QhrUd",
+      "kickoff_utc": "2026-12-26T17:30:00.000Z",
+      "venue": "The MKM Stadium",
+      "league_name": "プレミアリーグ",
+      "country_code": "eng",
+      "country_ja": "イングランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "f0figafm2v9h8ofo6slajj7xf",
+      "home_team": "ハル・シティ",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/4dxehcpeh1TAWVjVMOcR6.png",
+      "home_score": null,
+      "away_team_id": "c8h9bw1l82s06h77xxrelzhur",
+      "away_team": "リヴァプール",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/tmZv8dlClMWNkgWchYra-.png",
+      "away_score": null,
+      "jp_players": [
+        {
+          "name": "守田英正",
+          "team_id": 64
+        },
+        {
+          "name": "遠藤航",
+          "team_id": 40
+        }
+      ]
+    },
+    {
+      "fixture_id": "hDQoO32XIEWZrH5uu3A18",
+      "kickoff_utc": "2026-12-26T17:45:00.000Z",
+      "venue": "The BBSP Stadium, Rugby Park",
+      "league_name": "スコティッシュ・プレミアシップ",
+      "country_code": "sco",
+      "country_ja": "スコットランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "enzoyc121va61wtmjf4cm7p3d",
+      "home_team": "キルマーノック",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/ZzDbnbZF6gZo7oIf10f76.png",
+      "home_score": null,
+      "away_team_id": "cnnku8uihko7u4th0fms4pvg6",
+      "away_team": "レンジャーズ",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/o4JIKoUuAuqpQFaW3C_Od.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "CQWnvV5rBryuwkLevDL9S",
+      "kickoff_utc": "2026-12-26T19:45:00.000Z",
+      "venue": "Easi Arena",
+      "league_name": "ベルギー・プロリーグ",
+      "country_code": "bel",
+      "country_ja": "ベルギー",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "75b9wl3zixoytzcmvwavlp46i",
+      "home_team": "ラ・ルヴィエール",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/lQTkuSqRIpbXU0pp8WYJP.png",
+      "home_score": null,
+      "away_team_id": "B-QUVcw3h0yPay9n6GeDq",
+      "away_team": "ベフェレン",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/vhg_o9qOuwmJKxAzWBzUo.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "gAj4InpKvplcDJz5Fm6YX",
+      "kickoff_utc": "2026-12-26T19:45:00.000Z",
+      "venue": "Stade Maurice Dufrasne",
+      "league_name": "ベルギー・プロリーグ",
+      "country_code": "bel",
+      "country_ja": "ベルギー",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "5z1b7fuvpqe6vnigvopomvecu",
+      "home_team": "スタンダール・リエージュ",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/zL4Bthtsi-5EAUbA0zvbG.png",
+      "home_score": null,
+      "away_team_id": "ecj1gmc7pqcjo4sc9hvghj5u3",
+      "away_team": "ユニオン・サン＝ジロワーズ",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/sehSGczN8pONEyX6yzIqn.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "PAZ6ifH0GR225OE_09NO6",
+      "kickoff_utc": "2026-12-26T20:00:00.000Z",
+      "venue": "St James' Park",
+      "league_name": "プレミアリーグ",
+      "country_code": "eng",
+      "country_ja": "イングランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "7vn2i2kd35zuetw6b38gw9jsz",
+      "home_team": "ニューカッスル",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/QOXsJUYUPSZUGRUtXpb3-.png",
+      "home_score": null,
+      "away_team_id": "a3nyxabgsqlnqfkeg41m6tnpp",
+      "away_team": "マンチェスター・シティ",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/xnuod9agz6j1RYdDVUCrn.png",
       "away_score": null,
       "jp_players": []
     }
