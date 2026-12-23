@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T05:08:16.974011+00:00",
+  "fetched_at": "2026-12-23T13:16:22.801842+00:00",
   "clubs": [
     {
       "team_id": 167,
@@ -6769,15 +6769,15 @@
       "country_code": "jpn",
       "country_ja": "日本",
       "round": null,
-      "status": "FIXTURE",
+      "status": "RESULT",
       "home_team_id": "c893rjzz7makmez86fze25a2e",
       "home_team": "FC町田ゼルビア",
       "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/I7yTz2QieN9rTp27Dix-D.png",
-      "home_score": null,
+      "home_score": 1,
       "away_team_id": "3lyo0vqgndy4fuzlfo5l9ql30",
       "away_team": "柏レイソル",
       "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/jzomv6M57RGxaZNkG_ffQ.png",
-      "away_score": null,
+      "away_score": 4,
       "jp_players": []
     },
     {
@@ -6788,15 +6788,15 @@
       "country_code": "jpn",
       "country_ja": "日本",
       "round": null,
-      "status": "FIXTURE",
+      "status": "RESULT",
       "home_team_id": "89wr6p2dkh7wjxtbwhtsruu02",
       "home_team": "サンフレッチェ広島",
       "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/vx2tSU6dLYu4Iu0gfI3Az.png",
-      "home_score": null,
+      "home_score": 0,
       "away_team_id": "92br3632xgmc25jvr0jesfvl6",
       "away_team": "ガンバ大阪",
       "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/4v310h8oUziQokMuTX36d.png",
-      "away_score": null,
+      "away_score": 1,
       "jp_players": []
     },
     {
@@ -6807,15 +6807,15 @@
       "country_code": "jpn",
       "country_ja": "日本",
       "round": null,
-      "status": "FIXTURE",
+      "status": "RESULT",
       "home_team_id": "a1escgblmveduau3j1st0lbxn",
       "home_team": "清水エスパルス",
       "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/lvJymwMvcx7kQY-2PPba_.png",
-      "home_score": null,
+      "home_score": 0,
       "away_team_id": "9s2g5k3dlmfii452t8edaeozh",
       "away_team": "鹿島アントラーズ",
       "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/yg8gYoYZyvDRqKp1ELR3q.png",
-      "away_score": null,
+      "away_score": 2,
       "jp_players": []
     },
     {
@@ -6826,15 +6826,15 @@
       "country_code": "jpn",
       "country_ja": "日本",
       "round": null,
-      "status": "FIXTURE",
+      "status": "RESULT",
       "home_team_id": "ctm9as17rs95yhuz7qf53wfke",
       "home_team": "横浜FC",
       "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/_c38c72m_aaVZTL4n0zN4.png",
-      "home_score": null,
+      "home_score": 2,
       "away_team_id": "2cwez3hk2i75ope3qyu54cqh1",
       "away_team": "横浜F・マリノス",
       "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/uWxfDLh_sHfTndAczKVYb.png",
-      "away_score": null,
+      "away_score": 1,
       "jp_players": []
     },
     {
