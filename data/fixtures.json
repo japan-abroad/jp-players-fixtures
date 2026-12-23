@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T13:16:22.801842+00:00",
+  "fetched_at": "2026-12-23T22:39:34.220914+00:00",
   "clubs": [
     {
       "team_id": 167,
@@ -7479,6 +7479,44 @@
       "away_team_id": "a3nyxabgsqlnqfkeg41m6tnpp",
       "away_team": "マンチェスター・シティ",
       "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/xnuod9agz6j1RYdDVUCrn.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "PVf_m8YILSzCUltoRiUdw",
+      "kickoff_utc": "2026-12-27T04:10:00.000Z",
+      "venue": null,
+      "league_name": "天皇杯",
+      "country_code": "jpn",
+      "country_ja": "日本",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "3lyo0vqgndy4fuzlfo5l9ql30",
+      "home_team": "柏レイソル",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/jzomv6M57RGxaZNkG_ffQ.png",
+      "home_score": null,
+      "away_team_id": "92br3632xgmc25jvr0jesfvl6",
+      "away_team": "ガンバ大阪",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/4v310h8oUziQokMuTX36d.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "2TZA_U_HbPV-O84fTDsiS",
+      "kickoff_utc": "2026-12-27T06:05:00.000Z",
+      "venue": null,
+      "league_name": "天皇杯",
+      "country_code": "jpn",
+      "country_ja": "日本",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "9s2g5k3dlmfii452t8edaeozh",
+      "home_team": "鹿島アントラーズ",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/yg8gYoYZyvDRqKp1ELR3q.png",
+      "home_score": null,
+      "away_team_id": "ctm9as17rs95yhuz7qf53wfke",
+      "away_team": "横浜FC",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/_c38c72m_aaVZTL4n0zN4.png",
       "away_score": null,
       "jp_players": []
     },
