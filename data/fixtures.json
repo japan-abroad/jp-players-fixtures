@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T05:11:05.200732+00:00",
+  "fetched_at": "2026-12-28T12:03:11.739627+00:00",
   "clubs": [
     {
       "team_id": 167,
@@ -69,10 +69,6 @@
           "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/fVhnEKVa7YPQsTWzGVyJP.png",
           "away_score": 0,
           "jp_players": [
-            {
-              "name": "佃颯太",
-              "team_id": 631
-            },
             {
               "name": "安藤晃希",
               "team_id": 740
@@ -312,14 +308,6 @@
       "league_name": "チャンピオンシップ",
       "players": [
         {
-          "name": "古橋亨梧",
-          "position": null
-        },
-        {
-          "name": "藤本寛也",
-          "position": null
-        },
-        {
           "name": "岩田智輝",
           "position": null
         }
@@ -352,14 +340,6 @@
               "team_id": 67
             },
             {
-              "name": "古橋亨梧",
-              "team_id": 54
-            },
-            {
-              "name": "藤本寛也",
-              "team_id": 54
-            },
-            {
               "name": "岩田智輝",
               "team_id": 54
             }
@@ -384,14 +364,6 @@
           "away_score": null,
           "jp_players": [
             {
-              "name": "古橋亨梧",
-              "team_id": 54
-            },
-            {
-              "name": "藤本寛也",
-              "team_id": 54
-            },
-            {
               "name": "岩田智輝",
               "team_id": 54
             }
@@ -415,14 +387,6 @@
           "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/lLP7mx6Y24aptFGyXblZ9.png",
           "away_score": null,
           "jp_players": [
-            {
-              "name": "古橋亨梧",
-              "team_id": 54
-            },
-            {
-              "name": "藤本寛也",
-              "team_id": 54
-            },
             {
               "name": "岩田智輝",
               "team_id": 54
@@ -472,14 +436,6 @@
             {
               "name": "大橋祐紀",
               "team_id": 67
-            },
-            {
-              "name": "古橋亨梧",
-              "team_id": 54
-            },
-            {
-              "name": "藤本寛也",
-              "team_id": 54
             },
             {
               "name": "岩田智輝",
@@ -1022,11 +978,11 @@
       "league_name": "プレミアリーグ",
       "players": [
         {
-          "name": "冨安健洋",
+          "name": "鎌田大地",
           "position": null
         },
         {
-          "name": "鎌田大地",
+          "name": "冨安健洋",
           "position": null
         }
       ],
@@ -1050,11 +1006,11 @@
           "away_score": 1,
           "jp_players": [
             {
-              "name": "冨安健洋",
+              "name": "鎌田大地",
               "team_id": 52
             },
             {
-              "name": "鎌田大地",
+              "name": "冨安健洋",
               "team_id": 52
             }
           ]
@@ -1078,11 +1034,11 @@
           "away_score": null,
           "jp_players": [
             {
-              "name": "冨安健洋",
+              "name": "鎌田大地",
               "team_id": 52
             },
             {
-              "name": "鎌田大地",
+              "name": "冨安健洋",
               "team_id": 52
             }
           ]
@@ -1106,11 +1062,11 @@
           "away_score": null,
           "jp_players": [
             {
-              "name": "冨安健洋",
+              "name": "鎌田大地",
               "team_id": 52
             },
             {
-              "name": "鎌田大地",
+              "name": "冨安健洋",
               "team_id": 52
             }
           ]
@@ -1201,15 +1157,15 @@
       "league_name": "ブンデスリーガ",
       "players": [
         {
+          "name": "安藤智哉",
+          "position": null
+        },
+        {
           "name": "原大智",
           "position": null
         },
         {
           "name": "藤田譲瑠チマ",
-          "position": null
-        },
-        {
-          "name": "安藤智哉",
           "position": null
         }
       ],
@@ -1317,69 +1273,6 @@
       ]
     },
     {
-      "team_id": 631,
-      "team_name": "Gent",
-      "logo": "https://media.api-sports.io/football/teams/631.png",
-      "league_name": "ベルギー・プロリーグ",
-      "players": [
-        {
-          "name": "佃颯太",
-          "position": null
-        }
-      ],
-      "matches": [
-        {
-          "fixture_id": "2lF8_fmRspgl2NzTgU8Og",
-          "kickoff_utc": "2026-12-27T17:30:00.000Z",
-          "venue": "Planet Group Arena",
-          "league_name": "ベルギー・プロリーグ",
-          "country_code": "bel",
-          "country_ja": "ベルギー",
-          "round": null,
-          "status": "RESULT",
-          "home_team_id": "8y3iucyxguipljcmf87a11bk9",
-          "home_team": "ヘント",
-          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/-HlU_nF1_4IWdQJHHBLQc.png",
-          "home_score": 3,
-          "away_team_id": "7zibyotq1x1hq6pmgibhr0e6s",
-          "away_team": "アントワープ",
-          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/fVhnEKVa7YPQsTWzGVyJP.png",
-          "away_score": 0,
-          "jp_players": [
-            {
-              "name": "佃颯太",
-              "team_id": 631
-            },
-            {
-              "name": "安藤晃希",
-              "team_id": 740
-            },
-            {
-              "name": "野澤大志ブランドン",
-              "team_id": 740
-            },
-            {
-              "name": "綱島悠斗",
-              "team_id": 740
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "team_id": 363,
-      "team_name": "Hammarby FF",
-      "logo": "https://media.api-sports.io/football/teams/363.png",
-      "league_name": "アルスヴェンスカン",
-      "players": [
-        {
-          "name": "島佑成",
-          "position": null
-        }
-      ],
-      "matches": []
-    },
-    {
       "team_id": 166,
       "team_name": "Hannover 96",
       "logo": "https://media.api-sports.io/football/teams/166.png",
@@ -1387,10 +1280,6 @@
       "players": [
         {
           "name": "松田隼風",
-          "position": null
-        },
-        {
-          "name": "横田大祐",
           "position": null
         },
         {
@@ -1600,11 +1489,11 @@
       "league_name": "ベルギー・プロリーグ",
       "players": [
         {
-          "name": "木村誠二",
+          "name": "齋藤俊輔",
           "position": null
         },
         {
-          "name": "齋藤俊輔",
+          "name": "木村誠二",
           "position": null
         },
         {
@@ -1640,11 +1529,11 @@
               "team_id": 260
             },
             {
-              "name": "木村誠二",
+              "name": "齋藤俊輔",
               "team_id": 261
             },
             {
-              "name": "齋藤俊輔",
+              "name": "木村誠二",
               "team_id": 261
             },
             {
@@ -1738,15 +1627,15 @@
       "league_name": "リーグ・アン",
       "players": [
         {
+          "name": "瀬古歩夢",
+          "position": null
+        },
+        {
           "name": "水多海斗",
           "position": null
         },
         {
           "name": "中村草太",
-          "position": null
-        },
-        {
-          "name": "瀬古歩夢",
           "position": null
         }
       ],
@@ -1770,15 +1659,15 @@
           "away_score": null,
           "jp_players": [
             {
+              "name": "瀬古歩夢",
+              "team_id": 111
+            },
+            {
               "name": "水多海斗",
               "team_id": 111
             },
             {
               "name": "中村草太",
-              "team_id": 111
-            },
-            {
-              "name": "瀬古歩夢",
               "team_id": 111
             }
           ]
@@ -2022,7 +1911,7 @@
       "league_name": "MLS",
       "players": [
         {
-          "name": "吉田麻也",
+          "name": "古橋亨梧",
           "position": null
         }
       ],
@@ -2160,11 +2049,11 @@
               "team_id": 260
             },
             {
-              "name": "木村誠二",
+              "name": "齋藤俊輔",
               "team_id": 261
             },
             {
-              "name": "齋藤俊輔",
+              "name": "木村誠二",
               "team_id": 261
             },
             {
@@ -2317,15 +2206,15 @@
       "league_name": "ブンデスリーガ",
       "players": [
         {
+          "name": "鈴木唯人",
+          "position": null
+        },
+        {
           "name": "後藤啓介",
           "position": null
         },
         {
           "name": "山本理仁",
-          "position": null
-        },
-        {
-          "name": "鈴木唯人",
           "position": null
         }
       ],
@@ -2467,6 +2356,14 @@
       "league_name": "ベルギー・プロリーグ",
       "players": [
         {
+          "name": "小久保玲央ブライアン",
+          "position": null
+        },
+        {
+          "name": "谷口彰悟",
+          "position": null
+        },
+        {
           "name": "高井幸大",
           "position": null
         },
@@ -2476,14 +2373,6 @@
         },
         {
           "name": "石渡ネルソン",
-          "position": null
-        },
-        {
-          "name": "谷口彰悟",
-          "position": null
-        },
-        {
-          "name": "小久保玲央ブライアン",
           "position": null
         },
         {
@@ -2497,13 +2386,62 @@
         {
           "name": "畑大雅",
           "position": null
-        },
-        {
-          "name": "伊藤涼太郎",
-          "position": null
         }
       ],
-      "matches": []
+      "matches": [
+        {
+          "fixture_id": "9x8JmNXCcx9ereBCQ7wyE",
+          "kickoff_utc": "2026-12-27T12:30:00.000Z",
+          "venue": "Lotto Park",
+          "league_name": "ベルギー・プロリーグ",
+          "country_code": "bel",
+          "country_ja": "ベルギー",
+          "round": null,
+          "status": "RESULT",
+          "home_team_id": "6vyr13j6kbwdtxjwm1m4m8nu2",
+          "home_team": "アンデルレヒト",
+          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/z0ePKUE_BCGsivWvUbiJB.png",
+          "home_score": 2,
+          "away_team_id": "2989v3kho9h5jaboe1nr7lx21",
+          "away_team": "シント＝トロイデン",
+          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/ORd06xXb33I0qKkwkEojs.png",
+          "away_score": 2,
+          "jp_players": [
+            {
+              "name": "小久保玲央ブライアン",
+              "team_id": 735
+            },
+            {
+              "name": "谷口彰悟",
+              "team_id": 735
+            },
+            {
+              "name": "高井幸大",
+              "team_id": 735
+            },
+            {
+              "name": "荒木遼太郎",
+              "team_id": 735
+            },
+            {
+              "name": "石渡ネルソン",
+              "team_id": 735
+            },
+            {
+              "name": "新川志音",
+              "team_id": 735
+            },
+            {
+              "name": "松澤海斗",
+              "team_id": 735
+            },
+            {
+              "name": "畑大雅",
+              "team_id": 735
+            }
+          ]
+        }
+      ]
     },
     {
       "team_id": 1393,
@@ -2516,7 +2454,32 @@
           "position": null
         }
       ],
-      "matches": []
+      "matches": [
+        {
+          "fixture_id": "gAj4InpKvplcDJz5Fm6YX",
+          "kickoff_utc": "2026-12-26T19:45:00.000Z",
+          "venue": "Stade Maurice Dufrasne",
+          "league_name": "ベルギー・プロリーグ",
+          "country_code": "bel",
+          "country_ja": "ベルギー",
+          "round": null,
+          "status": "RESULT",
+          "home_team_id": "5z1b7fuvpqe6vnigvopomvecu",
+          "home_team": "スタンダール・リエージュ",
+          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/zL4Bthtsi-5EAUbA0zvbG.png",
+          "home_score": 0,
+          "away_team_id": "ecj1gmc7pqcjo4sc9hvghj5u3",
+          "away_team": "ユニオン・サン＝ジロワーズ",
+          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/sehSGczN8pONEyX6yzIqn.png",
+          "away_score": 3,
+          "jp_players": [
+            {
+              "name": "ハーフナー・ニッキ",
+              "team_id": 1393
+            }
+          ]
+        }
+      ]
     },
     {
       "team_id": 532,
@@ -2616,6 +2579,40 @@
       "players": [
         {
           "name": "指宿洋史",
+          "position": null
+        }
+      ],
+      "matches": []
+    },
+    {
+      "team_id": 18465620,
+      "team_name": "スロヴァン・ブラチスラヴァ",
+      "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/p2pDxL-oheA6pKZ_A8JJ8.png",
+      "league_name": "フォルトゥナ・リーガ",
+      "players": [
+        {
+          "name": "松岡大起",
+          "position": null
+        }
+      ],
+      "matches": []
+    },
+    {
+      "team_id": 19204365,
+      "team_name": "ホルシュタイン・キール",
+      "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/U8Lt3S9wunasRCGu7EcmE.png",
+      "league_name": "2. ブンデスリーガ",
+      "players": [
+        {
+          "name": "安部大晴",
+          "position": null
+        },
+        {
+          "name": "髙橋仁胡",
+          "position": null
+        },
+        {
+          "name": "関根大輝",
           "position": null
         }
       ],
@@ -3049,14 +3046,6 @@
           "team_id": 67
         },
         {
-          "name": "古橋亨梧",
-          "team_id": 54
-        },
-        {
-          "name": "藤本寛也",
-          "team_id": 54
-        },
-        {
           "name": "岩田智輝",
           "team_id": 54
         }
@@ -3289,11 +3278,11 @@
           "team_id": 260
         },
         {
-          "name": "木村誠二",
+          "name": "齋藤俊輔",
           "team_id": 261
         },
         {
-          "name": "齋藤俊輔",
+          "name": "木村誠二",
           "team_id": 261
         },
         {
@@ -3385,7 +3374,12 @@
       "away_team": "ユニオン・サン＝ジロワーズ",
       "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/sehSGczN8pONEyX6yzIqn.png",
       "away_score": 3,
-      "jp_players": []
+      "jp_players": [
+        {
+          "name": "ハーフナー・ニッキ",
+          "team_id": 1393
+        }
+      ]
     },
     {
       "fixture_id": "PAZ6ifH0GR225OE_09NO6",
@@ -3480,7 +3474,40 @@
       "away_team": "シント＝トロイデン",
       "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/ORd06xXb33I0qKkwkEojs.png",
       "away_score": 2,
-      "jp_players": []
+      "jp_players": [
+        {
+          "name": "小久保玲央ブライアン",
+          "team_id": 735
+        },
+        {
+          "name": "谷口彰悟",
+          "team_id": 735
+        },
+        {
+          "name": "高井幸大",
+          "team_id": 735
+        },
+        {
+          "name": "荒木遼太郎",
+          "team_id": 735
+        },
+        {
+          "name": "石渡ネルソン",
+          "team_id": 735
+        },
+        {
+          "name": "新川志音",
+          "team_id": 735
+        },
+        {
+          "name": "松澤海斗",
+          "team_id": 735
+        },
+        {
+          "name": "畑大雅",
+          "team_id": 735
+        }
+      ]
     },
     {
       "fixture_id": "IEbXkNluBDN7R45422alg",
@@ -3576,10 +3603,6 @@
       "away_score": 0,
       "jp_players": [
         {
-          "name": "佃颯太",
-          "team_id": 631
-        },
-        {
           "name": "安藤晃希",
           "team_id": 740
         },
@@ -3640,11 +3663,11 @@
       "away_score": 1,
       "jp_players": [
         {
-          "name": "冨安健洋",
+          "name": "鎌田大地",
           "team_id": 52
         },
         {
-          "name": "鎌田大地",
+          "name": "冨安健洋",
           "team_id": 52
         }
       ]
@@ -3953,14 +3976,6 @@
       "away_score": null,
       "jp_players": [
         {
-          "name": "古橋亨梧",
-          "team_id": 54
-        },
-        {
-          "name": "藤本寛也",
-          "team_id": 54
-        },
-        {
           "name": "岩田智輝",
           "team_id": 54
         }
@@ -4052,11 +4067,11 @@
       "away_score": null,
       "jp_players": [
         {
-          "name": "冨安健洋",
+          "name": "鎌田大地",
           "team_id": 52
         },
         {
-          "name": "鎌田大地",
+          "name": "冨安健洋",
           "team_id": 52
         }
       ]
@@ -4340,14 +4355,6 @@
       "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/lLP7mx6Y24aptFGyXblZ9.png",
       "away_score": null,
       "jp_players": [
-        {
-          "name": "古橋亨梧",
-          "team_id": 54
-        },
-        {
-          "name": "藤本寛也",
-          "team_id": 54
-        },
         {
           "name": "岩田智輝",
           "team_id": 54
@@ -4759,11 +4766,11 @@
       "away_score": null,
       "jp_players": [
         {
-          "name": "冨安健洋",
+          "name": "鎌田大地",
           "team_id": 52
         },
         {
-          "name": "鎌田大地",
+          "name": "冨安健洋",
           "team_id": 52
         }
       ]
@@ -5348,15 +5355,15 @@
       "away_score": null,
       "jp_players": [
         {
+          "name": "瀬古歩夢",
+          "team_id": 111
+        },
+        {
           "name": "水多海斗",
           "team_id": 111
         },
         {
           "name": "中村草太",
-          "team_id": 111
-        },
-        {
-          "name": "瀬古歩夢",
           "team_id": 111
         }
       ]
