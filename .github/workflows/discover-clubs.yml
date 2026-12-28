@@ -1,24 +1,22 @@
 name: Discover clubs with Japanese players
 
 # 日本人選手所属クラブの特定は、サッカーキング(soccer-king.jp)の
-# 「海外クラブ在籍日本人選手」一覧をスクレイピングし(APIクオータ消費なし)、
-# 得られたクラブ名をAPI-Footballでteam_idに解決する(クラブ数分のリクエスト、
-# 一度解決したクラブは data/team_id_cache.json に永続キャッシュされ再解決不要)。
-# resolve_jp_clubs.pyが残りクオータを自動検出して安全な範囲で実行するため、
-# 1回で終わらなければ同じワークフローをもう一度実行すれば続きから再開する。
+# 「海外クラブ在籍日本人選手」一覧をスクレイピングし、新しいクラブの
+# 国・リーグ・ロゴはgoal.com/jpの日程ページから取得する
+# (2026-12-28: API-Footballのアカウント停止を受けて置き換え)。
+# 解決したクラブは data/team_id_cache.json に保存され再解決不要。
 #
 # 2026-09-06追加: soccer-king.jpは移籍報道から掲載までのタイムラグが
 # 数週間〜数ヶ月に及ぶことがある(佐藤龍之介のバレンシア加入が2ヶ月未掲載
 # だった事例で発覚)。ゲキサカ「海外組ガイド」(主要7リーグのみだが反映が
 # 速い)を第2ソースとして追加し、突合で補完する。ゲキサカ側の取得自体は
-# APIクオータを消費しないため、この第2ソースの鮮度を活かすべく週次の
+# この第2ソースの鮮度を活かすべく週次の
 # 自動実行(cron)も追加した。
 
 on:
   workflow_dispatch:
   schedule:
-    # 毎週月曜3:00 UTC(日本時間12:00)。API-Footballクオータは新規クラブが
-    # 出た場合のみ消費するため、週次実行でも安全マージン内に収まる想定。
+    # 毎週月曜3:00 UTC(日本時間12:00)
     - cron: "0 3 * * 1"
 
 jobs:
@@ -40,9 +38,7 @@ jobs:
       - name: Scrape Japanese players list from gekisaka.jp (supplementary)
         run: python scripts/scrape_gekisaka_players.py
 
-      - name: Resolve club names to API-Football team IDs
-        env:
-          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+      - name: Resolve club names with goal.com
         run: python scripts/resolve_jp_clubs.py
 
       - name: Commit updated data

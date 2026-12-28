@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-09-06T09:16:40.487563+00:00",
+  "scraped_at": "2026-12-28T11:35:12.570050+00:00",
   "source_url": "https://www.soccer-king.jp/league/japanese",
   "players": [
     {
@@ -23,6 +23,42 @@
       "club_name_ja": "メルボルン・シティ"
     },
     {
+      "name_ja": "中山雄太",
+      "club_name_ja": "ツルヴェナ・ズヴェズダ"
+    },
+    {
+      "name_ja": "小久保玲央ブライアン",
+      "club_name_ja": "シント・トロイデン"
+    },
+    {
+      "name_ja": "谷口彰悟",
+      "club_name_ja": "シント・トロイデン"
+    },
+    {
+      "name_ja": "高井幸大",
+      "club_name_ja": "シント・トロイデン"
+    },
+    {
+      "name_ja": "荒木遼太郎",
+      "club_name_ja": "シント・トロイデン"
+    },
+    {
+      "name_ja": "石渡ネルソン",
+      "club_name_ja": "シント・トロイデン"
+    },
+    {
+      "name_ja": "新川志音",
+      "club_name_ja": "シント・トロイデン"
+    },
+    {
+      "name_ja": "松澤海斗",
+      "club_name_ja": "シント・トロイデン"
+    },
+    {
+      "name_ja": "畑大雅",
+      "club_name_ja": "シント・トロイデン"
+    },
+    {
       "name_ja": "田中碧",
       "club_name_ja": "リーズ"
     },
@@ -35,16 +71,32 @@
       "club_name_ja": "リヴァプール"
     },
     {
-      "name_ja": "冨安健洋",
+      "name_ja": "鎌田大地",
       "club_name_ja": "クリスタル・パレス"
     },
     {
-      "name_ja": "鎌田大地",
+      "name_ja": "冨安健洋",
       "club_name_ja": "クリスタル・パレス"
     },
     {
       "name_ja": "三笘薫",
       "club_name_ja": "ブライトン"
+    },
+    {
+      "name_ja": "鈴木淳之介",
+      "club_name_ja": "コペンハーゲン"
+    },
+    {
+      "name_ja": "鈴木唯人",
+      "club_name_ja": "フライブルク"
+    },
+    {
+      "name_ja": "後藤啓介",
+      "club_name_ja": "フライブルク"
+    },
+    {
+      "name_ja": "山本理仁",
+      "club_name_ja": "フライブルク"
     },
     {
       "name_ja": "守田英正",
@@ -63,6 +115,10 @@
       "club_name_ja": "アストン・ヴィラ"
     },
     {
+      "name_ja": "佐藤龍之介",
+      "club_name_ja": "バレンシア"
+    },
+    {
       "name_ja": "久保建英",
       "club_name_ja": "レアル・ソシエダ"
     },
@@ -73,30 +129,6 @@
     {
       "name_ja": "菅原由勢",
       "club_name_ja": "カリアリ"
-    },
-    {
-      "name_ja": "三好康児",
-      "club_name_ja": "ボーフム"
-    },
-    {
-      "name_ja": "後藤啓介",
-      "club_name_ja": "フライブルク"
-    },
-    {
-      "name_ja": "山本理仁",
-      "club_name_ja": "フライブルク"
-    },
-    {
-      "name_ja": "鈴木唯人",
-      "club_name_ja": "フライブルク"
-    },
-    {
-      "name_ja": "古川陽介",
-      "club_name_ja": "ダルムシュタット"
-    },
-    {
-      "name_ja": "秋山裕紀",
-      "club_name_ja": "ダルムシュタット"
     },
     {
       "name_ja": "町田浩樹",
@@ -151,15 +183,15 @@
       "club_name_ja": "アロウカ"
     },
     {
+      "name_ja": "瀬古歩夢",
+      "club_name_ja": "ル・アーヴル"
+    },
+    {
       "name_ja": "水多海斗",
       "club_name_ja": "ル・アーヴル"
     },
     {
       "name_ja": "中村草太",
-      "club_name_ja": "ル・アーヴル"
-    },
-    {
-      "name_ja": "瀬古歩夢",
       "club_name_ja": "ル・アーヴル"
     },
     {
@@ -173,6 +205,14 @@
     {
       "name_ja": "伊藤敦樹",
       "club_name_ja": "ボルトン・ワンダラーズ"
+    },
+    {
+      "name_ja": "小林友希",
+      "club_name_ja": "ヤギエロニア・ビャウィストク"
+    },
+    {
+      "name_ja": "松岡大起",
+      "club_name_ja": "スロヴァン・ブラチスラヴァ"
     },
     {
       "name_ja": "森下龍矢",
@@ -195,18 +235,6 @@
       "club_name_ja": "ザルツブルク"
     },
     {
-      "name_ja": "中山雄太",
-      "club_name_ja": "ツルヴェナ・ズヴェズダ"
-    },
-    {
-      "name_ja": "古橋亨梧",
-      "club_name_ja": "バーミンガム"
-    },
-    {
-      "name_ja": "藤本寛也",
-      "club_name_ja": "バーミンガム"
-    },
-    {
       "name_ja": "岩田智輝",
       "club_name_ja": "バーミンガム"
     },
@@ -223,8 +251,12 @@
       "club_name_ja": "バーンリー"
     },
     {
-      "name_ja": "鈴木淳之介",
-      "club_name_ja": "コペンハーゲン"
+      "name_ja": "市原吏音",
+      "club_name_ja": "AZ"
+    },
+    {
+      "name_ja": "毎熊晟矢",
+      "club_name_ja": "AZ"
     },
     {
       "name_ja": "渡辺剛",
@@ -235,19 +267,19 @@
       "club_name_ja": "PSV"
     },
     {
-      "name_ja": "市原吏音",
-      "club_name_ja": "AZ"
+      "name_ja": "高岡伶颯",
+      "club_name_ja": "パトロ・アイスデン・マースメヘレン"
     },
     {
-      "name_ja": "毎熊晟矢",
-      "club_name_ja": "AZ"
-    },
-    {
-      "name_ja": "木村誠二",
-      "club_name_ja": "ウェステルロー"
+      "name_ja": "笠柳翼",
+      "club_name_ja": "パトロ・アイスデン・マースメヘレン"
     },
     {
       "name_ja": "齋藤俊輔",
+      "club_name_ja": "ウェステルロー"
+    },
+    {
+      "name_ja": "木村誠二",
       "club_name_ja": "ウェステルロー"
     },
     {
@@ -255,8 +287,32 @@
       "club_name_ja": "ウェステルロー"
     },
     {
+      "name_ja": "永長鷹虎",
+      "club_name_ja": "ベールスホット"
+    },
+    {
+      "name_ja": "ポープ・ウィリアム",
+      "club_name_ja": "ベールスホット"
+    },
+    {
+      "name_ja": "原口元気",
+      "club_name_ja": "ベールスホット"
+    },
+    {
       "name_ja": "荻原拓也",
       "club_name_ja": "ルーヴェン"
+    },
+    {
+      "name_ja": "安部大晴",
+      "club_name_ja": "ホルシュタイン・キール"
+    },
+    {
+      "name_ja": "髙橋仁胡",
+      "club_name_ja": "ホルシュタイン・キール"
+    },
+    {
+      "name_ja": "関根大輝",
+      "club_name_ja": "ホルシュタイン・キール"
     },
     {
       "name_ja": "安藤晃希",
@@ -283,6 +339,14 @@
       "club_name_ja": "ゲンク"
     },
     {
+      "name_ja": "三好康児",
+      "club_name_ja": "ボーフム"
+    },
+    {
+      "name_ja": "安藤智哉",
+      "club_name_ja": "ザンクトパウリ"
+    },
+    {
       "name_ja": "原大智",
       "club_name_ja": "ザンクトパウリ"
     },
@@ -291,52 +355,16 @@
       "club_name_ja": "ザンクトパウリ"
     },
     {
-      "name_ja": "安藤智哉",
-      "club_name_ja": "ザンクトパウリ"
-    },
-    {
-      "name_ja": "高井幸大",
-      "club_name_ja": "シント・トロイデン"
-    },
-    {
-      "name_ja": "荒木遼太郎",
-      "club_name_ja": "シント・トロイデン"
-    },
-    {
-      "name_ja": "石渡ネルソン",
-      "club_name_ja": "シント・トロイデン"
-    },
-    {
-      "name_ja": "谷口彰悟",
-      "club_name_ja": "シント・トロイデン"
-    },
-    {
-      "name_ja": "小久保玲央ブライアン",
-      "club_name_ja": "シント・トロイデン"
-    },
-    {
-      "name_ja": "新川志音",
-      "club_name_ja": "シント・トロイデン"
-    },
-    {
-      "name_ja": "松澤海斗",
-      "club_name_ja": "シント・トロイデン"
-    },
-    {
-      "name_ja": "畑大雅",
-      "club_name_ja": "シント・トロイデン"
-    },
-    {
-      "name_ja": "伊藤涼太郎",
-      "club_name_ja": "シント・トロイデン"
-    },
-    {
       "name_ja": "倍井謙",
       "club_name_ja": "コルトレイク"
     },
     {
-      "name_ja": "佃颯太",
-      "club_name_ja": "ヘント"
+      "name_ja": "古川陽介",
+      "club_name_ja": "ダルムシュタット"
+    },
+    {
+      "name_ja": "秋山裕紀",
+      "club_name_ja": "ダルムシュタット"
     },
     {
       "name_ja": "塩貝健人",
@@ -344,10 +372,6 @@
     },
     {
       "name_ja": "松田隼風",
-      "club_name_ja": "ハノーファー"
-    },
-    {
-      "name_ja": "横田大祐",
       "club_name_ja": "ハノーファー"
     },
     {
@@ -371,7 +395,7 @@
       "club_name_ja": "バンクーバー・ホワイトキャップス"
     },
     {
-      "name_ja": "吉田麻也",
+      "name_ja": "古橋亨梧",
       "club_name_ja": "ロサンゼルス・ギャラクシー"
     },
     {
@@ -379,36 +403,8 @@
       "club_name_ja": "ラインドルフ・アルタッハ"
     },
     {
-      "name_ja": "高岡伶颯",
-      "club_name_ja": "パトロ・アイスデン・マースメヘレン"
-    },
-    {
-      "name_ja": "笠柳翼",
-      "club_name_ja": "パトロ・アイスデン・マースメヘレン"
-    },
-    {
-      "name_ja": "小林友希",
-      "club_name_ja": "ヤギエロニア・ビャウィストク"
-    },
-    {
-      "name_ja": "永長鷹虎",
-      "club_name_ja": "ベールスホット"
-    },
-    {
-      "name_ja": "ポープ・ウィリアム",
-      "club_name_ja": "ベールスホット"
-    },
-    {
-      "name_ja": "原口元気",
-      "club_name_ja": "ベールスホット"
-    },
-    {
       "name_ja": "福田翔生",
       "club_name_ja": "ブレンビー"
-    },
-    {
-      "name_ja": "島佑成",
-      "club_name_ja": "ハンマルビー"
     },
     {
       "name_ja": "常本佳吾",
@@ -417,16 +413,16 @@
   ],
   "club_name_map": {
     "アストン・ヴィラ": "Aston Villa F.C.",
+    "フランクフルト": "Eintracht Frankfurt",
     "バイエルン": "F.C. Bayern Munich",
     "ボルシアMG": "Borussia Monchengladbach",
-    "フランクフルト": "Eintracht Frankfurt",
     "ハノーファー": "Hannover 96",
     "ホッフェンハイム": "TSG 1899 Hoffenheim",
     "マインツ": "1. FSV Mainz 05",
     "シャルケ": "F.C. Schalke 04",
-    "ブレーメン": "SV Werder Bremen",
     "ヴォルフスブルク": "VfL Wolfsburg",
     "レアル・ソシエダ": "Real Sociedad",
+    "バレンシア": "Valencia C.F.",
     "リール": "Lille O.S.C.",
     "リヨン": "Olympique Lyonnais",
     "スタッド・ランス": "Stade de Reims",
@@ -436,13 +432,11 @@
     "ラス・パルマス": "UD Las Palmas",
     "ダルムシュタット": "SV Darmstadt 98",
     "モナコ": "A.S. Monaco F.C.",
-    "ヘント": "K.A.A. Gent",
     "バーゼル": "FC Basel 1893",
     "ハル・シティ": "Hull City A.F.C.",
     "フライブルク": "SC Freiburg",
     "レガネス": "CD Leganes",
     "カリアリ": "Cagliari Calcio",
-    "セルティック": "Celtic F.C.",
     "コペンハーゲン": "F.C. Copenhagen",
     "ブライトン": "Brighton & Hove Albion F.C.",
     "バーンリー": "Burnley F.C.",
@@ -454,15 +448,13 @@
     "ロサンゼルス・ギャラクシー": "LA Galaxy",
     "バンクーバー・ホワイトキャップス": "Vancouver Whitecaps FC",
     "イプスウィッチ": "Ipswich Town Football Club",
-    "ハンマルビー": "Hammarby Idrottsforening",
     "ニュルンベルク": "1.FC Nurnberg",
     "リーズ": "Leeds United F.C.",
     "バーミンガム": "Birmingham City Football Club",
     "コルトレイク": "Koninklijke Voetbalclub Kortrijk",
-    "シント・トロイデン": "Sint-Truidense",
+    "シント・トロイデン": "Sint-Truidense VV",
     "ツルヴェナ・ズヴェズダ": "FK CRVENA ZVEZDA",
     "ザンクトパウリ": "FC St. Pauli",
-    "ルツェルン": "FC Luzern",
     "ボーフム": "VfL Bochum",
     "メルボルン・シティ": "Melbourne City FC",
     "ゲンク": "K.R.C. Genk",
@@ -473,6 +465,7 @@
     "ロイヤル・アントワープ": "Royal Antwerp F.C.",
     "アトランタ・ユナイテッド": "Atlanta United FC",
     "ル・アーヴル": "Le Havre AC",
+    "ホルシュタイン・キール": "Holstein Kiel",
     "コヴェントリー": "Coventry City",
     "スパルタ・ロッテルダム": "Sparta Rotterdam",
     "ルーヴェン": "Oud-Heverlee Leuven",
@@ -482,6 +475,7 @@
     "ウェステルロー": "KVC Westerlo",
     "ウェリントン・フェニックスFC": "Wellington Phoenix Football Club",
     "ブラックバーン": "Blackburn Rovers F.C.",
+    "スロヴァン・ブラチスラヴァ": "ŠK Slovan Bratislava",
     "ヤギエロニア・ビャウィストク": "Jagiellonia Bialystok",
     "オークランドFC": "Auckland FC",
     "DCユナイテッド": "D.C. United",

@@ -220,7 +220,7 @@ def _throttle() -> None:
 
 def _normalize_name(name: str) -> str:
     name = unicodedata.normalize("NFKC", name)
-    for ch in "・＝･-　 ":
+    for ch in "・＝=･-　 ":
         name = name.replace(ch, "")
     return name.strip().lower()
 

@@ -1,5 +1,4 @@
 {
-  "season": 2024,
   "clubs": [
     {
       "team_id": 167,
@@ -165,14 +164,6 @@
       "country_code": "eng",
       "country_ja": "イングランド",
       "players": [
-        {
-          "name": "古橋亨梧",
-          "position": null
-        },
-        {
-          "name": "藤本寛也",
-          "position": null
-        },
         {
           "name": "岩田智輝",
           "position": null
@@ -340,11 +331,11 @@
       "country_ja": "イングランド",
       "players": [
         {
-          "name": "冨安健洋",
+          "name": "鎌田大地",
           "position": null
         },
         {
-          "name": "鎌田大地",
+          "name": "冨安健洋",
           "position": null
         }
       ]
@@ -446,15 +437,15 @@
       "country_ja": "ドイツ",
       "players": [
         {
+          "name": "安藤智哉",
+          "position": null
+        },
+        {
           "name": "原大智",
           "position": null
         },
         {
           "name": "藤田譲瑠チマ",
-          "position": null
-        },
-        {
-          "name": "安藤智哉",
           "position": null
         }
       ]
@@ -536,36 +527,6 @@
       ]
     },
     {
-      "team_id": 631,
-      "team_name": "Gent",
-      "team_name_ja": "ヘント",
-      "logo": "https://media.api-sports.io/football/teams/631.png",
-      "league_name": "ベルギー・プロリーグ",
-      "country_code": "bel",
-      "country_ja": "ベルギー",
-      "players": [
-        {
-          "name": "佃颯太",
-          "position": null
-        }
-      ]
-    },
-    {
-      "team_id": 363,
-      "team_name": "Hammarby FF",
-      "team_name_ja": "ハンマルビー",
-      "logo": "https://media.api-sports.io/football/teams/363.png",
-      "league_name": "アルスヴェンスカン",
-      "country_code": "swe",
-      "country_ja": "スウェーデン",
-      "players": [
-        {
-          "name": "島佑成",
-          "position": null
-        }
-      ]
-    },
-    {
       "team_id": 166,
       "team_name": "Hannover 96",
       "team_name_ja": "ハノーファー",
@@ -576,10 +537,6 @@
       "players": [
         {
           "name": "松田隼風",
-          "position": null
-        },
-        {
-          "name": "横田大祐",
           "position": null
         },
         {
@@ -643,11 +600,11 @@
       "country_ja": "ベルギー",
       "players": [
         {
-          "name": "木村誠二",
+          "name": "齋藤俊輔",
           "position": null
         },
         {
-          "name": "齋藤俊輔",
+          "name": "木村誠二",
           "position": null
         },
         {
@@ -696,15 +653,15 @@
       "country_ja": "フランス",
       "players": [
         {
+          "name": "瀬古歩夢",
+          "position": null
+        },
+        {
           "name": "水多海斗",
           "position": null
         },
         {
           "name": "中村草太",
-          "position": null
-        },
-        {
-          "name": "瀬古歩夢",
           "position": null
         }
       ]
@@ -764,7 +721,7 @@
       "country_ja": "アメリカ",
       "players": [
         {
-          "name": "吉田麻也",
+          "name": "古橋亨梧",
           "position": null
         }
       ]
@@ -930,15 +887,15 @@
       "country_ja": "ドイツ",
       "players": [
         {
+          "name": "鈴木唯人",
+          "position": null
+        },
+        {
           "name": "後藤啓介",
           "position": null
         },
         {
           "name": "山本理仁",
-          "position": null
-        },
-        {
-          "name": "鈴木唯人",
           "position": null
         }
       ]
@@ -1017,6 +974,14 @@
       "country_ja": "ベルギー",
       "players": [
         {
+          "name": "小久保玲央ブライアン",
+          "position": null
+        },
+        {
+          "name": "谷口彰悟",
+          "position": null
+        },
+        {
           "name": "高井幸大",
           "position": null
         },
@@ -1029,14 +994,6 @@
           "position": null
         },
         {
-          "name": "谷口彰悟",
-          "position": null
-        },
-        {
-          "name": "小久保玲央ブライアン",
-          "position": null
-        },
-        {
           "name": "新川志音",
           "position": null
         },
@@ -1046,10 +1003,6 @@
         },
         {
           "name": "畑大雅",
-          "position": null
-        },
-        {
-          "name": "伊藤涼太郎",
           "position": null
         }
       ]
@@ -1155,6 +1108,44 @@
       "players": [
         {
           "name": "指宿洋史",
+          "position": null
+        }
+      ]
+    },
+    {
+      "team_id": 18465620,
+      "team_name": "スロヴァン・ブラチスラヴァ",
+      "team_name_ja": "スロヴァン・ブラチスラヴァ",
+      "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/p2pDxL-oheA6pKZ_A8JJ8.png",
+      "league_name": "フォルトゥナ・リーガ",
+      "country_code": "slo",
+      "country_ja": "スロバキア",
+      "players": [
+        {
+          "name": "松岡大起",
+          "position": null
+        }
+      ]
+    },
+    {
+      "team_id": 19204365,
+      "team_name": "ホルシュタイン・キール",
+      "team_name_ja": "ホルシュタイン・キール",
+      "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/U8Lt3S9wunasRCGu7EcmE.png",
+      "league_name": "2. ブンデスリーガ",
+      "country_code": "ger",
+      "country_ja": "ドイツ",
+      "players": [
+        {
+          "name": "安部大晴",
+          "position": null
+        },
+        {
+          "name": "髙橋仁胡",
+          "position": null
+        },
+        {
+          "name": "関根大輝",
           "position": null
         }
       ]

@@ -1,9 +1,8 @@
 name: Update fixtures and deploy to GitHub Pages
 
 # 試合日程はgoal.com/jpをスクレイピングして取得する(API-Football無料プランの
-# 3日分ローリングウィンドウ制限を回避するため)。API-Footballはクラブ/選手の
-# 名寄せ(scripts/resolve_jp_clubs.py, 手動実行)にのみ使用し、この定期実行では
-# クオータを消費しない。
+# 3日分ローリングウィンドウ制限を回避するため)。クラブの特定は
+# discover-clubs.ymlが週次で行う(API-Footballは使わない)。
 #
 # イングランドの所属ディビジョン(プレミアリーグ/チャンピオンシップ)は
 # API-Football無料プランがシーズン2022〜2024しか参照できず現行シーズンに

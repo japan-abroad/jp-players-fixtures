@@ -614,5 +614,37 @@
     "country_code": "eng",
     "country_ja": "イングランド",
     "league_name": "チャンピオンシップ"
+  },
+  "Valencia C.F.": {
+    "team_id": 532,
+    "team_name": "Valencia",
+    "logo": "https://media.api-sports.io/football/teams/532.png",
+    "league_name": "ラ・リーガ",
+    "country_code": "spa",
+    "country_ja": "スペイン"
+  },
+  "Sint-Truidense VV": {
+    "team_id": 735,
+    "team_name": "St. Truiden",
+    "logo": "https://media.api-sports.io/football/teams/735.png",
+    "league_name": "ベルギー・プロリーグ",
+    "country_code": "bel",
+    "country_ja": "ベルギー"
+  },
+  "Holstein Kiel": {
+    "team_id": 19204365,
+    "team_name": "ホルシュタイン・キール",
+    "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/U8Lt3S9wunasRCGu7EcmE.png",
+    "country_code": "ger",
+    "country_ja": "ドイツ",
+    "league_name": "2. ブンデスリーガ"
+  },
+  "ŠK Slovan Bratislava": {
+    "team_id": 18465620,
+    "team_name": "スロヴァン・ブラチスラヴァ",
+    "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/p2pDxL-oheA6pKZ_A8JJ8.png",
+    "country_code": "slo",
+    "country_ja": "スロバキア",
+    "league_name": "フォルトゥナ・リーガ"
   }
 }
