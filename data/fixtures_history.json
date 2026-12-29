@@ -23915,6 +23915,30 @@
           "team_id": 52
         }
       ]
+    },
+    {
+      "fixture_id": "7EGO_MPOPDMpamk3xO7AI",
+      "kickoff_utc": "2026-12-28T18:45:00.000Z",
+      "venue": "Estadio Cidade de Barcelos",
+      "league_name": "プリメイラ・リーガ",
+      "country_code": "",
+      "country_ja": "ポルトガル",
+      "round": null,
+      "status": "RESULT",
+      "home_team_id": "bwt8yfk8rkcwiwyr0mopd7wqd",
+      "home_team": "ジル・ヴィセンテ",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/YebijJtupYlhLD-DcaOH6.png",
+      "home_score": 1,
+      "away_team_id": "dich5v7sw466smbqap0d9rbyj",
+      "away_team": "アロウカ",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/mrffyeyzLA8UGck9pymVN.png",
+      "away_score": 1,
+      "jp_players": [
+        {
+          "name": "福井太智",
+          "team_id": 240
+        }
+      ]
     }
   ]
 }

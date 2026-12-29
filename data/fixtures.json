@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T15:47:52.697857+00:00",
+  "fetched_at": "2026-12-29T01:33:26.545436+00:00",
   "clubs": [
     {
       "team_id": 167,
@@ -105,15 +105,15 @@
           "country_code": "",
           "country_ja": "ポルトガル",
           "round": null,
-          "status": "FIXTURE",
+          "status": "RESULT",
           "home_team_id": "bwt8yfk8rkcwiwyr0mopd7wqd",
           "home_team": "ジル・ヴィセンテ",
           "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/YebijJtupYlhLD-DcaOH6.png",
-          "home_score": null,
+          "home_score": 1,
           "away_team_id": "dich5v7sw466smbqap0d9rbyj",
           "away_team": "アロウカ",
           "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/mrffyeyzLA8UGck9pymVN.png",
-          "away_score": null,
+          "away_score": 1,
           "jp_players": [
             {
               "name": "福井太智",
@@ -135,30 +135,6 @@
         }
       ],
       "matches": [
-        {
-          "fixture_id": "K1IBmzCN0yN24kwOQCTZF",
-          "kickoff_utc": "2026-12-21T20:00:00.000Z",
-          "venue": "Stamford Bridge",
-          "league_name": "プレミアリーグ",
-          "country_code": "eng",
-          "country_ja": "イングランド",
-          "round": null,
-          "status": "RESULT",
-          "home_team_id": "9q0arba2kbnywth8bkxlhgmdr",
-          "home_team": "チェルシー",
-          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/SjdczUGF4_BRwRXxhI65A.png",
-          "home_score": 0,
-          "away_team_id": "b496gs285it6bheuikox6z9mj",
-          "away_team": "アストン・ヴィラ",
-          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/SF8AxfgUS_KjL5IYozgP8.png",
-          "away_score": 2,
-          "jp_players": [
-            {
-              "name": "鈴木彩艶",
-              "team_id": 66
-            }
-          ]
-        },
         {
           "fixture_id": "aZfBLrDjSTrU1Zpgsf_wT",
           "kickoff_utc": "2026-12-26T12:30:00.000Z",
@@ -2621,68 +2597,6 @@
   ],
   "matches": [
     {
-      "fixture_id": "XE17efQPlBij6QyvdKTmh",
-      "kickoff_utc": "2026-12-21T17:00:00.000Z",
-      "venue": "Papara Park",
-      "league_name": "スュペル・リグ",
-      "country_code": "tur",
-      "country_ja": "トルコ",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "2yab38jdfl0gk2tei1mq40o06",
-      "home_team": "トラブゾンスポル",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/ljfExxFhMsk4SjnotquVi.png",
-      "home_score": 0,
-      "away_team_id": "b703zecenioz21dnj3p63v3f7",
-      "away_team": "コジャエリスポル",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/b703zecenioz21dnj3p63v3f7.png",
-      "away_score": 1,
-      "jp_players": []
-    },
-    {
-      "fixture_id": "K1IBmzCN0yN24kwOQCTZF",
-      "kickoff_utc": "2026-12-21T20:00:00.000Z",
-      "venue": "Stamford Bridge",
-      "league_name": "プレミアリーグ",
-      "country_code": "eng",
-      "country_ja": "イングランド",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "9q0arba2kbnywth8bkxlhgmdr",
-      "home_team": "チェルシー",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/SjdczUGF4_BRwRXxhI65A.png",
-      "home_score": 0,
-      "away_team_id": "b496gs285it6bheuikox6z9mj",
-      "away_team": "アストン・ヴィラ",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/SF8AxfgUS_KjL5IYozgP8.png",
-      "away_score": 2,
-      "jp_players": [
-        {
-          "name": "鈴木彩艶",
-          "team_id": 66
-        }
-      ]
-    },
-    {
-      "fixture_id": "7FYWvZVDONP46boioz-q1",
-      "kickoff_utc": "2026-12-21T20:00:00.000Z",
-      "venue": "San Mames",
-      "league_name": "ラ・リーガ",
-      "country_code": "esp",
-      "country_ja": "スペイン",
-      "round": null,
-      "status": "RESULT",
-      "home_team_id": "3czravw89omgc9o4s0w3l1bg5",
-      "home_team": "アスレティック・クルブ",
-      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/eGyF5dy7bNB1xgLO59jKO.png",
-      "home_score": 2,
-      "away_team_id": "ah8dala7suqqkj04n2l8xz4zd",
-      "away_team": "ベティス",
-      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/2T5f6J0B-Nq2CDo_UnOPA.png",
-      "away_score": 1,
-      "jp_players": []
-    },
-    {
       "fixture_id": "R7gPXpB3SAWbYD05cV0ou",
       "kickoff_utc": "2026-12-23T09:30:00.000Z",
       "venue": null,
@@ -3680,15 +3594,15 @@
       "country_code": "",
       "country_ja": "ポルトガル",
       "round": null,
-      "status": "FIXTURE",
+      "status": "RESULT",
       "home_team_id": "bwt8yfk8rkcwiwyr0mopd7wqd",
       "home_team": "ジル・ヴィセンテ",
       "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/YebijJtupYlhLD-DcaOH6.png",
-      "home_score": null,
+      "home_score": 1,
       "away_team_id": "dich5v7sw466smbqap0d9rbyj",
       "away_team": "アロウカ",
       "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/mrffyeyzLA8UGck9pymVN.png",
-      "away_score": null,
+      "away_score": 1,
       "jp_players": [
         {
           "name": "福井太智",
@@ -5522,6 +5436,25 @@
       "away_team_id": "1r541mega6d838hi0p44sv0h2",
       "away_team": "デポルティーボ・ラ・コルーニャ",
       "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/inlIG6UAnEU8nbKfOrrTj.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "6k1FeZr8xA8PMXRwPeB8W",
+      "kickoff_utc": "2027-01-04T20:00:00.000Z",
+      "venue": "Estadio de La Cartuja",
+      "league_name": "ラ・リーガ",
+      "country_code": "esp",
+      "country_ja": "スペイン",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "ah8dala7suqqkj04n2l8xz4zd",
+      "home_team": "ベティス",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/2T5f6J0B-Nq2CDo_UnOPA.png",
+      "home_score": null,
+      "away_team_id": "4dtdjgnpdq9uw4sdutti0vaar",
+      "away_team": "アラベス",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/X6lBTfioqkgJxMwiWveOF.png",
       "away_score": null,
       "jp_players": []
     }
