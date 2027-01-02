@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T23:20:26.940816+00:00",
+  "fetched_at": "2027-01-02T05:13:31.013035+00:00",
   "clubs": [
     {
       "team_id": 167,
@@ -1357,7 +1357,40 @@
           "position": null
         }
       ],
-      "matches": []
+      "matches": [
+        {
+          "fixture_id": "M2aWSvWJU9T-lYhBkERsu",
+          "kickoff_utc": "2027-01-08T19:30:00.000Z",
+          "venue": "Signal Iduna Park",
+          "league_name": "ブンデスリーガ",
+          "country_code": "ger",
+          "country_ja": "ドイツ",
+          "round": null,
+          "status": "FIXTURE",
+          "home_team_id": "dt4pinj0vw0t0cvz7za6mhmzy",
+          "home_team": "ボルシア・ドルトムント",
+          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/NQmlb_o-k_LwQWMnSW1Hg.png",
+          "home_score": null,
+          "away_team_id": "1c7qokc1j5z50cjj4tcu32haa",
+          "away_team": "マインツ",
+          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/6qhpGye-8kKzKbtBEYifl.png",
+          "away_score": null,
+          "jp_players": [
+            {
+              "name": "佐野海舟",
+              "team_id": 164
+            },
+            {
+              "name": "川﨑颯太",
+              "team_id": 164
+            },
+            {
+              "name": "川崎颯太",
+              "team_id": 164
+            }
+          ]
+        }
+      ]
     },
     {
       "team_id": 209,
@@ -2206,6 +2239,30 @@
               "team_id": 80
             }
           ]
+        },
+        {
+          "fixture_id": "VcgE5NFU0E598zyYyVM0Y",
+          "kickoff_utc": "2027-01-08T20:00:00.000Z",
+          "venue": null,
+          "league_name": "クープドゥフランス",
+          "country_code": "",
+          "country_ja": "フランス",
+          "round": null,
+          "status": "FIXTURE",
+          "home_team_id": "rdgsMCvziH3Kjz7e_R-CW",
+          "home_team": "米国マルセイユEndoumeカタラン",
+          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/SmI6EiNFbFP6DKaqtNZn8.png",
+          "home_score": null,
+          "away_team_id": "121le8unjfzug3iu9pgkqa1c7",
+          "away_team": "リヨン",
+          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/5Wjps2omUxhAudljKlnYl.png",
+          "away_score": null,
+          "jp_players": [
+            {
+              "name": "中村敬斗",
+              "team_id": 80
+            }
+          ]
         }
       ]
     },
@@ -2609,6 +2666,30 @@
           "away_team": "カーディフ・シティ",
           "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/umd_nxcLKjcMu4r_wzEwa.png",
           "away_score": 1,
+          "jp_players": [
+            {
+              "name": "松木玖生",
+              "team_id": 41
+            }
+          ]
+        },
+        {
+          "fixture_id": "zYuO52k9F39iPJh8-g-oe",
+          "kickoff_utc": "2027-01-08T19:30:00.000Z",
+          "venue": "St. Mary's Stadium",
+          "league_name": "FAカップ",
+          "country_code": "eng",
+          "country_ja": "イングランド",
+          "round": null,
+          "status": "FIXTURE",
+          "home_team_id": "d5ydtvt96bv7fq04yqm2w2632",
+          "home_team": "サウサンプトン",
+          "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/d5ydtvt96bv7fq04yqm2w2632.png",
+          "home_score": null,
+          "away_team_id": "40d2qd8lr1tgsvmg5l1fzaf4o",
+          "away_team": "ミルウォール",
+          "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/nt2jzvnaHIqr2SlqiaCHW.png",
+          "away_score": null,
           "jp_players": [
             {
               "name": "松木玖生",
@@ -6351,6 +6432,181 @@
         {
           "name": "佐藤龍之介",
           "team_id": 532
+        }
+      ]
+    },
+    {
+      "fixture_id": "Y4zTry8GSugLfvMrv1pSz",
+      "kickoff_utc": "2027-01-08T19:00:00.000Z",
+      "venue": "De Grolsch Veste",
+      "league_name": "エールディヴィジ",
+      "country_code": "ned",
+      "country_ja": "オランダ",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "4tic29sox7m39fy1ztgv0jsiq",
+      "home_team": "トゥウェンテ",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/GoY_X1_NqW3TI2exuSFqw.png",
+      "home_score": null,
+      "away_team_id": "3ebril33e08ddzob4bhq8awsr",
+      "away_team": "フォルトゥナ・シッタート",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/cpgr753AvOqi9thO_kuUm.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "M2aWSvWJU9T-lYhBkERsu",
+      "kickoff_utc": "2027-01-08T19:30:00.000Z",
+      "venue": "Signal Iduna Park",
+      "league_name": "ブンデスリーガ",
+      "country_code": "ger",
+      "country_ja": "ドイツ",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "dt4pinj0vw0t0cvz7za6mhmzy",
+      "home_team": "ボルシア・ドルトムント",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/NQmlb_o-k_LwQWMnSW1Hg.png",
+      "home_score": null,
+      "away_team_id": "1c7qokc1j5z50cjj4tcu32haa",
+      "away_team": "マインツ",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/6qhpGye-8kKzKbtBEYifl.png",
+      "away_score": null,
+      "jp_players": [
+        {
+          "name": "佐野海舟",
+          "team_id": 164
+        },
+        {
+          "name": "川﨑颯太",
+          "team_id": 164
+        },
+        {
+          "name": "川崎颯太",
+          "team_id": 164
+        }
+      ]
+    },
+    {
+      "fixture_id": "PK3Y9nmuuCR8eF7ZLrxlm",
+      "kickoff_utc": "2027-01-08T19:30:00.000Z",
+      "venue": "King Power Stadium",
+      "league_name": "FAカップ",
+      "country_code": "eng",
+      "country_ja": "イングランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "avxknfz4f6ob0rv9dbnxdzde0",
+      "home_team": "レスター・シティ",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/kTxQirOSZpAVNnILwBKqi.png",
+      "home_score": null,
+      "away_team_id": "dmypntcdsl5w8w8pcqs0b8mpj",
+      "away_team": "ウィガン・アスレティック",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/ocI3XDS6ULOcL9W6Ee3cb.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "zYuO52k9F39iPJh8-g-oe",
+      "kickoff_utc": "2027-01-08T19:30:00.000Z",
+      "venue": "St. Mary's Stadium",
+      "league_name": "FAカップ",
+      "country_code": "eng",
+      "country_ja": "イングランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "d5ydtvt96bv7fq04yqm2w2632",
+      "home_team": "サウサンプトン",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/d5ydtvt96bv7fq04yqm2w2632.png",
+      "home_score": null,
+      "away_team_id": "40d2qd8lr1tgsvmg5l1fzaf4o",
+      "away_team": "ミルウォール",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/nt2jzvnaHIqr2SlqiaCHW.png",
+      "away_score": null,
+      "jp_players": [
+        {
+          "name": "松木玖生",
+          "team_id": 41
+        }
+      ]
+    },
+    {
+      "fixture_id": "CVeGc5roj7Wt4oQilDMyi",
+      "kickoff_utc": "2027-01-08T19:30:00.000Z",
+      "venue": "Molineux Stadium",
+      "league_name": "FAカップ",
+      "country_code": "eng",
+      "country_ja": "イングランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "b9si1jn1lfxfund69e9ogcu2n",
+      "home_team": "ウォルヴァーハンプトン",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/srO_TaMkRk5zT3FflsbRO.png",
+      "home_score": null,
+      "away_team_id": "ehd2iemqmschhj2ec0vayztzz",
+      "away_team": "エヴァートン",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/iIwZqNWWnwOqqxdraiDVy.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "k5hAtEq3EXRf8Fcvn0DZM",
+      "kickoff_utc": "2027-01-08T19:45:00.000Z",
+      "venue": "The University of Bradford Stadium",
+      "league_name": "FAカップ",
+      "country_code": "eng",
+      "country_ja": "イングランド",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "2b5k2yusdx2ctd5cdv739p3il",
+      "home_team": "ブラッドフォード・シティ",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/2b5k2yusdx2ctd5cdv739p3il.png",
+      "home_score": null,
+      "away_team_id": "4dsgumo7d4zupm2ugsvm4zm4d",
+      "away_team": "アーセナル",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/wLV3UOVHQ0BtSiGQy5jrS.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "4kZ6PuE1LamrVIVoX4No3",
+      "kickoff_utc": "2027-01-08T20:00:00.000Z",
+      "venue": "Estadio Martinez Valero",
+      "league_name": "ラ・リーガ",
+      "country_code": "esp",
+      "country_ja": "スペイン",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "4yg9ttzw0m51048doksv8uq5r",
+      "home_team": "エルチェ",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/bwDVNh_KTDdJ5VdwrYMve.png",
+      "home_score": null,
+      "away_team_id": "1n1j0wsl763lq7ee1k0c11c02",
+      "away_team": "ヘタフェ",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/1n1j0wsl763lq7ee1k0c11c02.png",
+      "away_score": null,
+      "jp_players": []
+    },
+    {
+      "fixture_id": "VcgE5NFU0E598zyYyVM0Y",
+      "kickoff_utc": "2027-01-08T20:00:00.000Z",
+      "venue": null,
+      "league_name": "クープドゥフランス",
+      "country_code": "",
+      "country_ja": "フランス",
+      "round": null,
+      "status": "FIXTURE",
+      "home_team_id": "rdgsMCvziH3Kjz7e_R-CW",
+      "home_team": "米国マルセイユEndoumeカタラン",
+      "home_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/SmI6EiNFbFP6DKaqtNZn8.png",
+      "home_score": null,
+      "away_team_id": "121le8unjfzug3iu9pgkqa1c7",
+      "away_team": "リヨン",
+      "away_logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/large/5Wjps2omUxhAudljKlnYl.png",
+      "away_score": null,
+      "jp_players": [
+        {
+          "name": "中村敬斗",
+          "team_id": 80
         }
       ]
     }
